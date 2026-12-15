@@ -614,7 +614,7 @@ class MonsterEntry(BaseModel):
         ]
 
 
-class Monster(BaseModel):
+class Monster(CoerceStrBase):
     id: int
     name: str
     type: str

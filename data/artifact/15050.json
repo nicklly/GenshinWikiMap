@@ -1,0 +1,33 @@
+{
+  "id": "15050",
+  "name": "遥天奉翠华引",
+  "short_name": "遥天",
+  "level_list": [
+    4,
+    5
+  ],
+  "icon": "UI_RelicIcon_15050_4",
+  "part_list": {
+    "UI_RelicIcon_15050_4": {
+      "name": "尘露一捻",
+      "part": "生之花"
+    },
+    "UI_RelicIcon_15050_2": {
+      "name": "清溪拾羽",
+      "part": "死之羽"
+    },
+    "UI_RelicIcon_15050_5": {
+      "name": "玉漏眠迟",
+      "part": "时之沙"
+    },
+    "UI_RelicIcon_15050_1": {
+      "name": "韶景倾杯",
+      "part": "空之杯"
+    },
+    "UI_RelicIcon_15050_3": {
+      "name": "晴云选冠",
+      "part": "理之冠"
+    }
+  },
+  "buff": []
+}

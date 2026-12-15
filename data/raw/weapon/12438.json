@@ -1,0 +1,219 @@
+{
+  "id": 12438,
+  "rank": 4,
+  "type": "双手剑",
+  "name": "炎烈狮牙",
+  "description": "于千年前锻造的大剑，铭刻着一段关于抗争的过往，其剑风如疾风般迅捷，亦如焰火般炽烈。",
+  "specialProp": "FIGHT_PROP_CHARGE_EFFICIENCY",
+  "icon": "UI_EquipIcon_Claymore_NatlanEventVennessa",
+  "storyId": [
+    "12438"
+  ],
+  "affix": {
+    "112438": {
+      "name": "共愿的盟誓之歌",
+      "upgrade": {
+        "0": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<color=#99FFFFFF>20%<\/color>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<color=#99FFFFFF>280%<\/color>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+        "1": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<color=#99FFFFFF>25%<\/color>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<color=#99FFFFFF>350%<\/color>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+        "2": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<color=#99FFFFFF>30%<\/color>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<color=#99FFFFFF>420%<\/color>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+        "3": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<color=#99FFFFFF>35%<\/color>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<color=#99FFFFFF>490%<\/color>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。",
+        "4": "装备者处于队伍后台至少5秒后，获得「焕生星火」效果：攻击力提升<color=#99FFFFFF>40%<\/color>；在战斗状态下，切换上场时会对附近的敌人造成相当于装备者攻击力<color=#99FFFFFF>560%<\/color>的范围伤害，该效果每14秒至多触发一次。不处于队伍后台超过10秒后，「焕生星火」效果将会移除。"
+      }
+    }
+  },
+  "route": "Blazing Lionfang",
+  "upgrade": {
+    "awakenCost": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "prop": [
+      {
+        "initValue": 42.401,
+        "propType": "FIGHT_PROP_BASE_ATTACK",
+        "type": "GROW_CURVE_ATTACK_201"
+      },
+      {
+        "initValue": 0.1,
+        "propType": "FIGHT_PROP_CHARGE_EFFICIENCY",
+        "type": "GROW_CURVE_CRITICAL_201"
+      }
+    ],
+    "promote": [
+      {
+        "unlockMaxLevel": 20,
+        "promoteLevel": 0
+      },
+      {
+        "promoteLevel": 1,
+        "costItems": {
+          "112149": 2,
+          "112158": 3,
+          "114061": 3
+        },
+        "coinCost": 5000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 25.9
+        },
+        "requiredPlayerLevel": 15,
+        "unlockMaxLevel": 40
+      },
+      {
+        "promoteLevel": 2,
+        "costItems": {
+          "112149": 8,
+          "112158": 12,
+          "114062": 3
+        },
+        "coinCost": 15000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 51.9
+        },
+        "requiredPlayerLevel": 25,
+        "unlockMaxLevel": 50
+      },
+      {
+        "promoteLevel": 3,
+        "costItems": {
+          "112150": 6,
+          "112159": 6,
+          "114062": 6
+        },
+        "coinCost": 20000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 77.8
+        },
+        "requiredPlayerLevel": 30,
+        "unlockMaxLevel": 60
+      },
+      {
+        "promoteLevel": 4,
+        "costItems": {
+          "112150": 9,
+          "112159": 12,
+          "114063": 3
+        },
+        "coinCost": 30000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 103.7
+        },
+        "requiredPlayerLevel": 35,
+        "unlockMaxLevel": 70
+      },
+      {
+        "promoteLevel": 5,
+        "costItems": {
+          "112151": 6,
+          "112160": 9,
+          "114063": 6
+        },
+        "coinCost": 35000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 129.7
+        },
+        "requiredPlayerLevel": 40,
+        "unlockMaxLevel": 80
+      },
+      {
+        "promoteLevel": 6,
+        "costItems": {
+          "112151": 12,
+          "112160": 18,
+          "114064": 4
+        },
+        "coinCost": 45000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 155.6
+        },
+        "requiredPlayerLevel": 50,
+        "unlockMaxLevel": 90
+      }
+    ]
+  },
+  "ascension": {
+    "112149": 1,
+    "112150": 2,
+    "112151": 3,
+    "112158": 2,
+    "112159": 3,
+    "112160": 4,
+    "114061": 2,
+    "114062": 3,
+    "114063": 4,
+    "114064": 5
+  },
+  "items": {
+    "202": {
+      "name": "摩拉",
+      "rank": 3,
+      "icon": "UI_ItemIcon_202"
+    },
+    "104011": {
+      "name": "精锻用杂矿",
+      "rank": 1,
+      "icon": "UI_ItemIcon_104011"
+    },
+    "104012": {
+      "name": "精锻用良矿",
+      "rank": 2,
+      "icon": "UI_ItemIcon_104012"
+    },
+    "104013": {
+      "name": "精锻用魔矿",
+      "rank": 3,
+      "icon": "UI_ItemIcon_104013"
+    },
+    "112149": {
+      "name": "嵌合种",
+      "rank": 1,
+      "icon": "UI_ItemIcon_112149"
+    },
+    "112150": {
+      "name": "并生嵌合胞",
+      "rank": 2,
+      "icon": "UI_ItemIcon_112150"
+    },
+    "112151": {
+      "name": "源生嵌合体",
+      "rank": 3,
+      "icon": "UI_ItemIcon_112151"
+    },
+    "112158": {
+      "name": "雪结片心",
+      "rank": 2,
+      "icon": "UI_ItemIcon_112158"
+    },
+    "112159": {
+      "name": "雪结镜心",
+      "rank": 3,
+      "icon": "UI_ItemIcon_112159"
+    },
+    "112160": {
+      "name": "雪结无明心",
+      "rank": 4,
+      "icon": "UI_ItemIcon_112160"
+    },
+    "114061": {
+      "name": "贡祭炽心的惶恐",
+      "rank": 2,
+      "icon": "UI_ItemIcon_114061"
+    },
+    "114062": {
+      "name": "贡祭炽心的踌躇",
+      "rank": 3,
+      "icon": "UI_ItemIcon_114062"
+    },
+    "114063": {
+      "name": "贡祭炽心的决绝",
+      "rank": 4,
+      "icon": "UI_ItemIcon_114063"
+    },
+    "114064": {
+      "name": "贡祭炽心的荣膺",
+      "rank": 5,
+      "icon": "UI_ItemIcon_114064"
+    }
+  }
+}

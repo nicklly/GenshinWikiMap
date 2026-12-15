@@ -1,0 +1,17 @@
+{
+  "name": "达妮卡收到的小礼物",
+  "description": "内含一枚小巧的发饰，莫罗佐娃把它握在手里许久，才终于鼓起勇气送出。它不算贵重，却有分量——像一枚小小的锚，将少女自小深植于心的敬意，稳稳固定在榜样的发间。",
+  "descriptionCodex": null,
+  "type": "小道具",
+  "recipe": null,
+  "storyId": null,
+  "mapMark": null,
+  "source": null,
+  "additions": {
+    "requiredBy": null,
+    "droppedBy": null
+  },
+  "icon": "UI_ItemIcon_220142",
+  "rank": 4,
+  "route": "A Small Gift for Danica"
+}

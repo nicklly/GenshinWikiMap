@@ -2087,6 +2087,23 @@
     "release": 1790024400,
     "route": "Vesna"
   },
+  "10000147": {
+    "id": 10000147,
+    "rank": 5,
+    "name": "达妮卡",
+    "element": "Electric",
+    "weaponType": "WEAPON_CLAYMORE",
+    "region": "SNEZHNAYA_STAR",
+    "specialProp": "FIGHT_PROP_ATTACK_PERCENT",
+    "bodyType": "LADY",
+    "icon": "UI_AvatarIcon_Danica",
+    "birthday": [
+      4,
+      9
+    ],
+    "release": 1797285600,
+    "route": "Danica"
+  },
   "10000148": {
     "id": 10000148,
     "rank": 4,
@@ -2103,6 +2120,23 @@
     ],
     "release": 1786395600,
     "route": "Alyosha"
+  },
+  "10000149": {
+    "id": 10000149,
+    "rank": 5,
+    "name": "安娜丝塔夏",
+    "element": "Ice",
+    "weaponType": "WEAPON_BOW",
+    "region": "SNEZHNAYA_STAR",
+    "specialProp": "FIGHT_PROP_CRITICAL_HURT",
+    "bodyType": "LADY",
+    "icon": "UI_AvatarIcon_Anastasya",
+    "birthday": [
+      12,
+      22
+    ],
+    "release": 1797285600,
+    "route": "Anastasya"
   },
   "10000150": {
     "id": 10000150,

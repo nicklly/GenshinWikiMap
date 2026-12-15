@@ -1,0 +1,52 @@
+{
+  "id": 15050,
+  "name": "遥天奉翠华引",
+  "levelList": [
+    4,
+    5
+  ],
+  "affixList": {
+    "2150500": "元素充能效率提高20%。",
+    "2150501": "装备者的元素战技与元素爆发造成的伤害提升25%。\\n霄灯再度升起时，或许还会得到全新的加护…"
+  },
+  "icon": "UI_RelicIcon_15050_4",
+  "route": "Empyrean Sojourn",
+  "suit": {
+    "EQUIP_BRACER": {
+      "id": 50442,
+      "name": "尘露一捻",
+      "description": "翠玉仿刻的花卉，曾是某位乐师赠予友人的信物。",
+      "maxLevel": 17,
+      "icon": "UI_RelicIcon_15050_4"
+    },
+    "EQUIP_NECKLACE": {
+      "id": 50422,
+      "name": "清溪拾羽",
+      "description": "翠玉装饰的鸟羽，曾被某位乐师置于琴轸。",
+      "maxLevel": 17,
+      "icon": "UI_RelicIcon_15050_2"
+    },
+    "EQUIP_SHOES": {
+      "id": 50452,
+      "name": "玉漏眠迟",
+      "description": "翠玉打制的日晷，在夜中当然没办法计时。",
+      "maxLevel": 17,
+      "icon": "UI_RelicIcon_15050_5"
+    },
+    "EQUIP_RING": {
+      "id": 50412,
+      "name": "韶景倾杯",
+      "description": "翠玉锻造的杯盏，曾被某位乐师置于琴边。",
+      "maxLevel": 17,
+      "icon": "UI_RelicIcon_15050_1"
+    },
+    "EQUIP_DRESS": {
+      "id": 50432,
+      "name": "晴云选冠",
+      "description": "翠玉雕琢的步摇，曾被某位乐师珍重地收于妆匣。",
+      "maxLevel": 17,
+      "icon": "UI_RelicIcon_15050_3"
+    }
+  },
+  "source": null
+}

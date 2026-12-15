@@ -6246,6 +6246,46 @@
       "rank": 4,
       "route": "Shattered Stability Anchor"
     },
+    "113094": {
+      "id": 113094,
+      "name": "光溢幻象的甲胄",
+      "type": "characterLevelUpMaterial",
+      "recipe": true,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_113094",
+      "rank": 5,
+      "route": "Effulgent Illusion's Armor"
+    },
+    "113095": {
+      "id": 113095,
+      "name": "光溢幻象的冠冕",
+      "type": "characterLevelUpMaterial",
+      "recipe": true,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_113095",
+      "rank": 5,
+      "route": "Effulgent Illusion's Crown"
+    },
+    "113096": {
+      "id": 113096,
+      "name": "光溢幻象的根源",
+      "type": "characterLevelUpMaterial",
+      "recipe": true,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_113096",
+      "rank": 5,
+      "route": "Effulgent Illusion's Essence"
+    },
+    "113097": {
+      "id": 113097,
+      "name": "破损的燧石",
+      "type": "characterLevelUpMaterial",
+      "recipe": null,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_113097",
+      "rank": 4,
+      "route": "Damaged Flint"
+    },
     "114001": {
       "id": 114001,
       "name": "高塔孤王的破瓦",
@@ -7285,6 +7325,26 @@
       "icon": "UI_ItemIcon_129003",
       "rank": 5,
       "route": "Moon-Prayer Blossom From Columbina"
+    },
+    "129004": {
+      "id": 129004,
+      "name": "「黎明」之前的回忆",
+      "type": "questItem",
+      "recipe": null,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_129004",
+      "rank": 5,
+      "route": "Memories Before \"Dawn\""
+    },
+    "129005": {
+      "id": 129005,
+      "name": "成愿宝珠",
+      "type": "questItem",
+      "recipe": null,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_129005",
+      "rank": 5,
+      "route": "Orb of Fulfilled Wishes"
     },
     "140001": {
       "id": 140001,
@@ -8355,6 +8415,16 @@
       "icon": "UI_ItemIcon_121736",
       "rank": 4,
       "route": "Mitya's Accessory Box"
+    },
+    "220142": {
+      "id": 220142,
+      "name": "达妮卡收到的小礼物",
+      "type": "gadget",
+      "recipe": null,
+      "mapMark": false,
+      "icon": "UI_ItemIcon_220142",
+      "rank": 4,
+      "route": "A Small Gift for Danica"
     }
   }
 }

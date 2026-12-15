@@ -836,6 +836,15 @@
     "icon": "UI_EquipIcon_Claymore_GlintstoneClaymore",
     "route": "Blade of Atonement"
   },
+  "12438": {
+    "id": 12438,
+    "rank": 4,
+    "type": "WEAPON_CLAYMORE",
+    "name": "炎烈狮牙",
+    "specialProp": "FIGHT_PROP_CHARGE_EFFICIENCY",
+    "icon": "UI_EquipIcon_Claymore_NatlanEventVennessa",
+    "route": "Blazing Lionfang"
+  },
   "12501": {
     "id": 12501,
     "rank": 5,
@@ -934,6 +943,15 @@
     "specialProp": "FIGHT_PROP_CRITICAL_HURT",
     "icon": "UI_EquipIcon_Claymore_CrystallineSword",
     "route": "A Teaspoon of Transcendence"
+  },
+  "12517": {
+    "id": 12517,
+    "rank": 5,
+    "type": "WEAPON_CLAYMORE",
+    "name": "春潮",
+    "specialProp": "FIGHT_PROP_ATTACK_PERCENT",
+    "icon": "UI_EquipIcon_Claymore_Anchor",
+    "route": "Torrents of Spring"
   },
   "13101": {
     "id": 13101,
@@ -2276,6 +2294,15 @@
     "icon": "UI_EquipIcon_Bow_Alkonost",
     "route": "Golden Frostbound Oath"
   },
+  "15517": {
+    "id": 15517,
+    "rank": 5,
+    "type": "WEAPON_BOW",
+    "name": "银昼",
+    "specialProp": "FIGHT_PROP_CRITICAL_HURT",
+    "icon": "UI_EquipIcon_Bow_Ullr",
+    "route": "Silverdawn"
+  },
   "310001": {
     "id": 310001,
     "rank": 4,
@@ -2520,20 +2547,20 @@
     "id": 390002,
     "rank": 4,
     "type": "WEAPON_SWORD_ONE_HAND",
-    "name": "星锋剑",
+    "name": "星锋剑·源光",
     "specialProp": "NONE",
     "isWeaponSkin": true,
     "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya01",
-    "route": "Exaiphanes Blade"
+    "route": "Exaiphanes Blade: First Light"
   },
   "390003": {
     "id": 390003,
     "rank": 4,
     "type": "WEAPON_SWORD_ONE_HAND",
-    "name": "星锋剑",
+    "name": "星锋剑·流辉",
     "specialProp": "NONE",
     "isWeaponSkin": true,
     "icon": "UI_EquipIcon_Sword_WeaponQuestSnezhnaya02",
-    "route": "Exaiphanes Blade"
+    "route": "Exaiphanes Blade: Brilliance"
   }
 }

@@ -321,7 +321,7 @@ def update_weapon():
 
         # 如果没有这个武器的详细信息，或者需要更新，则更新
         if need_update or not data_save_path.exists():
-            weapon_info = Weapon.model_validate_json(save_path)
+            weapon_info = Weapon.model_validate_json(save_path.read_text(encoding='utf-8'))
             dict_data = weapon_info.save_data()
             if data_save_path.exists():
                 old_data = load_json(data_save_path)
@@ -429,7 +429,7 @@ def update_monster():
             time.sleep(1)
 
         if need_update:
-            monster_info = Monster.model_validate_json(raw_data_file_path)
+            monster_info = Monster.model_validate_json(raw_data_file_path.read_text(encoding='utf-8'))
             draw_monster_map(monster_info)
 
     save_json(monster_alias_list, DATA / '原魔列表.json')

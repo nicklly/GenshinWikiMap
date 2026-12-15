@@ -1,0 +1,219 @@
+{
+  "id": 12517,
+  "rank": 5,
+  "type": "双手剑",
+  "name": "春潮",
+  "description": "如船锚般沉重的巨剑，传说在遥远的过去曾属于贝洛沃迪港的建城者。",
+  "specialProp": "FIGHT_PROP_ATTACK_PERCENT",
+  "icon": "UI_EquipIcon_Claymore_Anchor",
+  "storyId": [
+    "12517"
+  ],
+  "affix": {
+    "112517": {
+      "name": "破浪的雷响",
+      "upgrade": {
+        "0": "装备者的攻击力提升<color=#99FFFFFF>16%<\/color>。装备者元素类型为雷元素的攻击命中敌人时，将获得「侍者的律准」，持续15秒：队伍中当前场上角色造成的星超导反应伤害提升<color=#99FFFFFF>20%<\/color>。效果持续期间，装备者触发星超导反应或视为造成星超导反应伤害的攻击命中敌人时，上述效果将获得强化：装备者的攻击力进一步提升<color=#99FFFFFF>16%<\/color>，且队伍中当前场上角色造成的星超导反应伤害进一步提升<color=#99FFFFFF>20%<\/color>。装备者处于队伍后台时，依然能触发上述效果。",
+        "1": "装备者的攻击力提升<color=#99FFFFFF>20%<\/color>。装备者元素类型为雷元素的攻击命中敌人时，将获得「侍者的律准」，持续15秒：队伍中当前场上角色造成的星超导反应伤害提升<color=#99FFFFFF>25%<\/color>。效果持续期间，装备者触发星超导反应或视为造成星超导反应伤害的攻击命中敌人时，上述效果将获得强化：装备者的攻击力进一步提升<color=#99FFFFFF>20%<\/color>，且队伍中当前场上角色造成的星超导反应伤害进一步提升<color=#99FFFFFF>25%<\/color>。装备者处于队伍后台时，依然能触发上述效果。",
+        "2": "装备者的攻击力提升<color=#99FFFFFF>24%<\/color>。装备者元素类型为雷元素的攻击命中敌人时，将获得「侍者的律准」，持续15秒：队伍中当前场上角色造成的星超导反应伤害提升<color=#99FFFFFF>30%<\/color>。效果持续期间，装备者触发星超导反应或视为造成星超导反应伤害的攻击命中敌人时，上述效果将获得强化：装备者的攻击力进一步提升<color=#99FFFFFF>24%<\/color>，且队伍中当前场上角色造成的星超导反应伤害进一步提升<color=#99FFFFFF>30%<\/color>。装备者处于队伍后台时，依然能触发上述效果。",
+        "3": "装备者的攻击力提升<color=#99FFFFFF>28%<\/color>。装备者元素类型为雷元素的攻击命中敌人时，将获得「侍者的律准」，持续15秒：队伍中当前场上角色造成的星超导反应伤害提升<color=#99FFFFFF>35%<\/color>。效果持续期间，装备者触发星超导反应或视为造成星超导反应伤害的攻击命中敌人时，上述效果将获得强化：装备者的攻击力进一步提升<color=#99FFFFFF>28%<\/color>，且队伍中当前场上角色造成的星超导反应伤害进一步提升<color=#99FFFFFF>35%<\/color>。装备者处于队伍后台时，依然能触发上述效果。",
+        "4": "装备者的攻击力提升<color=#99FFFFFF>32%<\/color>。装备者元素类型为雷元素的攻击命中敌人时，将获得「侍者的律准」，持续15秒：队伍中当前场上角色造成的星超导反应伤害提升<color=#99FFFFFF>40%<\/color>。效果持续期间，装备者触发星超导反应或视为造成星超导反应伤害的攻击命中敌人时，上述效果将获得强化：装备者的攻击力进一步提升<color=#99FFFFFF>32%<\/color>，且队伍中当前场上角色造成的星超导反应伤害进一步提升<color=#99FFFFFF>40%<\/color>。装备者处于队伍后台时，依然能触发上述效果。"
+      }
+    }
+  },
+  "route": "Torrents of Spring",
+  "upgrade": {
+    "awakenCost": [
+      2000,
+      4000,
+      8000,
+      16000
+    ],
+    "prop": [
+      {
+        "initValue": 49.1377,
+        "propType": "FIGHT_PROP_BASE_ATTACK",
+        "type": "GROW_CURVE_ATTACK_303"
+      },
+      {
+        "initValue": 0.036,
+        "propType": "FIGHT_PROP_ATTACK_PERCENT",
+        "type": "GROW_CURVE_CRITICAL_301"
+      }
+    ],
+    "promote": [
+      {
+        "unlockMaxLevel": 20,
+        "promoteLevel": 0
+      },
+      {
+        "promoteLevel": 1,
+        "costItems": {
+          "112149": 3,
+          "112152": 5,
+          "114085": 5
+        },
+        "coinCost": 10000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 31.1
+        },
+        "requiredPlayerLevel": 15,
+        "unlockMaxLevel": 40
+      },
+      {
+        "promoteLevel": 2,
+        "costItems": {
+          "112149": 12,
+          "112152": 18,
+          "114086": 5
+        },
+        "coinCost": 20000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 62.2
+        },
+        "requiredPlayerLevel": 25,
+        "unlockMaxLevel": 50
+      },
+      {
+        "promoteLevel": 3,
+        "costItems": {
+          "112150": 9,
+          "112153": 9,
+          "114086": 9
+        },
+        "coinCost": 30000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 93.4
+        },
+        "requiredPlayerLevel": 30,
+        "unlockMaxLevel": 60
+      },
+      {
+        "promoteLevel": 4,
+        "costItems": {
+          "112150": 14,
+          "112153": 18,
+          "114087": 5
+        },
+        "coinCost": 45000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 124.5
+        },
+        "requiredPlayerLevel": 35,
+        "unlockMaxLevel": 70
+      },
+      {
+        "promoteLevel": 5,
+        "costItems": {
+          "112151": 9,
+          "112154": 14,
+          "114087": 9
+        },
+        "coinCost": 55000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 155.6
+        },
+        "requiredPlayerLevel": 40,
+        "unlockMaxLevel": 80
+      },
+      {
+        "promoteLevel": 6,
+        "costItems": {
+          "112151": 18,
+          "112154": 27,
+          "114088": 6
+        },
+        "coinCost": 65000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 186.7
+        },
+        "requiredPlayerLevel": 50,
+        "unlockMaxLevel": 90
+      }
+    ]
+  },
+  "ascension": {
+    "112149": 1,
+    "112150": 2,
+    "112151": 3,
+    "112152": 2,
+    "112153": 3,
+    "112154": 4,
+    "114085": 2,
+    "114086": 3,
+    "114087": 4,
+    "114088": 5
+  },
+  "items": {
+    "202": {
+      "name": "摩拉",
+      "rank": 3,
+      "icon": "UI_ItemIcon_202"
+    },
+    "104011": {
+      "name": "精锻用杂矿",
+      "rank": 1,
+      "icon": "UI_ItemIcon_104011"
+    },
+    "104012": {
+      "name": "精锻用良矿",
+      "rank": 2,
+      "icon": "UI_ItemIcon_104012"
+    },
+    "104013": {
+      "name": "精锻用魔矿",
+      "rank": 3,
+      "icon": "UI_ItemIcon_104013"
+    },
+    "112149": {
+      "name": "嵌合种",
+      "rank": 1,
+      "icon": "UI_ItemIcon_112149"
+    },
+    "112150": {
+      "name": "并生嵌合胞",
+      "rank": 2,
+      "icon": "UI_ItemIcon_112150"
+    },
+    "112151": {
+      "name": "源生嵌合体",
+      "rank": 3,
+      "icon": "UI_ItemIcon_112151"
+    },
+    "112152": {
+      "name": "沉积残片",
+      "rank": 2,
+      "icon": "UI_ItemIcon_112152"
+    },
+    "112153": {
+      "name": "沉积结块",
+      "rank": 3,
+      "icon": "UI_ItemIcon_112153"
+    },
+    "112154": {
+      "name": "沉积增生物",
+      "rank": 4,
+      "icon": "UI_ItemIcon_112154"
+    },
+    "114085": {
+      "name": "苍星军势的始动",
+      "rank": 2,
+      "icon": "UI_ItemIcon_114085"
+    },
+    "114086": {
+      "name": "苍星军势的集结",
+      "rank": 3,
+      "icon": "UI_ItemIcon_114086"
+    },
+    "114087": {
+      "name": "苍星军势的鸣令",
+      "rank": 4,
+      "icon": "UI_ItemIcon_114087"
+    },
+    "114088": {
+      "name": "苍星军势的征服",
+      "rank": 5,
+      "icon": "UI_ItemIcon_114088"
+    }
+  }
+}

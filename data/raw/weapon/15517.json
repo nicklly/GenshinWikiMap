@@ -1,0 +1,219 @@
+{
+  "id": 15517,
+  "rank": 5,
+  "type": "弓",
+  "name": "银昼",
+  "description": "如冬日黎明般澄净的长弓，据载受锻于克什尼克之炬的第一缕晶火。",
+  "specialProp": "FIGHT_PROP_CRITICAL_HURT",
+  "icon": "UI_EquipIcon_Bow_Ullr",
+  "storyId": [
+    "15517"
+  ],
+  "affix": {
+    "115517": {
+      "name": "致白星的序礼",
+      "upgrade": {
+        "0": "装备者施放元素战技或元素爆发时，获得「白冕的遗礼」：攻击力提升<color=#99FFFFFF>40%<\/color>，星烁反应的暴击伤害提升<color=#99FFFFFF>40%<\/color>，持续6秒。持续期间，装备者触发星烁反应或造成星烁反应伤害时，会使该效果的持续时间延长3秒，每次效果持续期间至多触发8次，每0.1秒至多触发一次；此外，装备者触发星烁反应或造成星烁反应伤害时，还会为装备者恢复<color=#99FFFFFF>10<\/color>点元素能量，每18秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。",
+        "1": "装备者施放元素战技或元素爆发时，获得「白冕的遗礼」：攻击力提升<color=#99FFFFFF>52%<\/color>，星烁反应的暴击伤害提升<color=#99FFFFFF>52%<\/color>，持续6秒。持续期间，装备者触发星烁反应或造成星烁反应伤害时，会使该效果的持续时间延长3秒，每次效果持续期间至多触发8次，每0.1秒至多触发一次；此外，装备者触发星烁反应或造成星烁反应伤害时，还会为装备者恢复<color=#99FFFFFF>10.5<\/color>点元素能量，每18秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。",
+        "2": "装备者施放元素战技或元素爆发时，获得「白冕的遗礼」：攻击力提升<color=#99FFFFFF>64%<\/color>，星烁反应的暴击伤害提升<color=#99FFFFFF>64%<\/color>，持续6秒。持续期间，装备者触发星烁反应或造成星烁反应伤害时，会使该效果的持续时间延长3秒，每次效果持续期间至多触发8次，每0.1秒至多触发一次；此外，装备者触发星烁反应或造成星烁反应伤害时，还会为装备者恢复<color=#99FFFFFF>11<\/color>点元素能量，每18秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。",
+        "3": "装备者施放元素战技或元素爆发时，获得「白冕的遗礼」：攻击力提升<color=#99FFFFFF>76%<\/color>，星烁反应的暴击伤害提升<color=#99FFFFFF>76%<\/color>，持续6秒。持续期间，装备者触发星烁反应或造成星烁反应伤害时，会使该效果的持续时间延长3秒，每次效果持续期间至多触发8次，每0.1秒至多触发一次；此外，装备者触发星烁反应或造成星烁反应伤害时，还会为装备者恢复<color=#99FFFFFF>11.5<\/color>点元素能量，每18秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。",
+        "4": "装备者施放元素战技或元素爆发时，获得「白冕的遗礼」：攻击力提升<color=#99FFFFFF>88%<\/color>，星烁反应的暴击伤害提升<color=#99FFFFFF>88%<\/color>，持续6秒。持续期间，装备者触发星烁反应或造成星烁反应伤害时，会使该效果的持续时间延长3秒，每次效果持续期间至多触发8次，每0.1秒至多触发一次；此外，装备者触发星烁反应或造成星烁反应伤害时，还会为装备者恢复<color=#99FFFFFF>12<\/color>点元素能量，每18秒至多触发一次。装备者处于队伍后台时，依然能触发上述效果。"
+      }
+    }
+  },
+  "route": "Silverdawn",
+  "upgrade": {
+    "awakenCost": [
+      2000,
+      4000,
+      8000,
+      16000
+    ],
+    "prop": [
+      {
+        "initValue": 47.537,
+        "propType": "FIGHT_PROP_BASE_ATTACK",
+        "type": "GROW_CURVE_ATTACK_302"
+      },
+      {
+        "initValue": 0.096,
+        "propType": "FIGHT_PROP_CRITICAL_HURT",
+        "type": "GROW_CURVE_CRITICAL_301"
+      }
+    ],
+    "promote": [
+      {
+        "unlockMaxLevel": 20,
+        "promoteLevel": 0
+      },
+      {
+        "promoteLevel": 1,
+        "costItems": {
+          "112146": 3,
+          "112158": 5,
+          "114093": 5
+        },
+        "coinCost": 10000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 31.1
+        },
+        "requiredPlayerLevel": 15,
+        "unlockMaxLevel": 40
+      },
+      {
+        "promoteLevel": 2,
+        "costItems": {
+          "112146": 12,
+          "112158": 18,
+          "114094": 5
+        },
+        "coinCost": 20000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 62.2
+        },
+        "requiredPlayerLevel": 25,
+        "unlockMaxLevel": 50
+      },
+      {
+        "promoteLevel": 3,
+        "costItems": {
+          "112147": 9,
+          "112159": 9,
+          "114094": 9
+        },
+        "coinCost": 30000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 93.4
+        },
+        "requiredPlayerLevel": 30,
+        "unlockMaxLevel": 60
+      },
+      {
+        "promoteLevel": 4,
+        "costItems": {
+          "112147": 14,
+          "112159": 18,
+          "114095": 5
+        },
+        "coinCost": 45000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 124.5
+        },
+        "requiredPlayerLevel": 35,
+        "unlockMaxLevel": 70
+      },
+      {
+        "promoteLevel": 5,
+        "costItems": {
+          "112148": 9,
+          "112160": 14,
+          "114095": 9
+        },
+        "coinCost": 55000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 155.6
+        },
+        "requiredPlayerLevel": 40,
+        "unlockMaxLevel": 80
+      },
+      {
+        "promoteLevel": 6,
+        "costItems": {
+          "112148": 18,
+          "112160": 27,
+          "114096": 6
+        },
+        "coinCost": 65000,
+        "addProps": {
+          "FIGHT_PROP_BASE_ATTACK": 186.7
+        },
+        "requiredPlayerLevel": 50,
+        "unlockMaxLevel": 90
+      }
+    ]
+  },
+  "ascension": {
+    "112146": 1,
+    "112147": 2,
+    "112148": 3,
+    "112158": 2,
+    "112159": 3,
+    "112160": 4,
+    "114093": 2,
+    "114094": 3,
+    "114095": 4,
+    "114096": 5
+  },
+  "items": {
+    "202": {
+      "name": "摩拉",
+      "rank": 3,
+      "icon": "UI_ItemIcon_202"
+    },
+    "104011": {
+      "name": "精锻用杂矿",
+      "rank": 1,
+      "icon": "UI_ItemIcon_104011"
+    },
+    "104012": {
+      "name": "精锻用良矿",
+      "rank": 2,
+      "icon": "UI_ItemIcon_104012"
+    },
+    "104013": {
+      "name": "精锻用魔矿",
+      "rank": 3,
+      "icon": "UI_ItemIcon_104013"
+    },
+    "112146": {
+      "name": "幻造萤屑",
+      "rank": 1,
+      "icon": "UI_ItemIcon_112146"
+    },
+    "112147": {
+      "name": "幻造裂晶",
+      "rank": 2,
+      "icon": "UI_ItemIcon_112147"
+    },
+    "112148": {
+      "name": "幻造晶鳞石",
+      "rank": 3,
+      "icon": "UI_ItemIcon_112148"
+    },
+    "112158": {
+      "name": "雪结片心",
+      "rank": 2,
+      "icon": "UI_ItemIcon_112158"
+    },
+    "112159": {
+      "name": "雪结镜心",
+      "rank": 3,
+      "icon": "UI_ItemIcon_112159"
+    },
+    "112160": {
+      "name": "雪结无明心",
+      "rank": 4,
+      "icon": "UI_ItemIcon_112160"
+    },
+    "114093": {
+      "name": "凛雪帝皇的复生",
+      "rank": 2,
+      "icon": "UI_ItemIcon_114093"
+    },
+    "114094": {
+      "name": "凛雪帝皇的庆仪",
+      "rank": 3,
+      "icon": "UI_ItemIcon_114094"
+    },
+    "114095": {
+      "name": "凛雪帝皇的悲恤",
+      "rank": 4,
+      "icon": "UI_ItemIcon_114095"
+    },
+    "114096": {
+      "name": "凛雪帝皇的辞决",
+      "rank": 5,
+      "icon": "UI_ItemIcon_114096"
+    }
+  }
+}
