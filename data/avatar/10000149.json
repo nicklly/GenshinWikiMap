@@ -1,0 +1,132 @@
+{
+  "id": 10000149,
+  "name": "安娜丝塔夏",
+  "element": "冰",
+  "weapon": "弓",
+  "rank": 5,
+  "region": "至冬",
+  "icon": {
+    "avatar": "UI_AvatarIcon_Anastasya",
+    "side": "UI_AvatarIcon_Side_Anastasya",
+    "card": "UI_AvatarIcon_Anastasya_Card",
+    "splash": "UI_Gacha_AvatarImg_Anastasya",
+    "slice": "UI_Gacha_AvatarIcon_Anastasya"
+  },
+  "property": [
+    {
+      "base": {
+        "propType": "FIGHT_PROP_BASE_HP",
+        "initValue": 991.4528,
+        "type": "GROW_CURVE_HP_S5"
+      },
+      "promote": [
+        850.0811,
+        1454.0862,
+        2259.4263,
+        2863.4312,
+        3467.4363,
+        4071.4412
+      ]
+    },
+    {
+      "base": {
+        "propType": "FIGHT_PROP_BASE_ATTACK",
+        "initValue": 27.7438,
+        "type": "GROW_CURVE_ATTACK_S5"
+      },
+      "promote": [
+        23.786062,
+        40.686684,
+        63.220848,
+        80.121475,
+        97.022095,
+        113.922714
+      ]
+    },
+    {
+      "base": {
+        "propType": "FIGHT_PROP_BASE_DEFENSE",
+        "initValue": 60.60779,
+        "type": "GROW_CURVE_HP_S5"
+      },
+      "promote": [
+        51.9669,
+        88.89075,
+        138.12254,
+        175.0464,
+        211.97025,
+        248.8941
+      ]
+    },
+    {
+      "name": "FIGHT_PROP_CRITICAL_HURT",
+      "promote": [
+        23.786062,
+        0.096,
+        0.192,
+        0.192,
+        0.288,
+        0.384
+      ]
+    }
+  ],
+  "talent": {
+    "11491": {
+      "name": "长冬破晓",
+      "icon": "Skill_A_02"
+    },
+    "11492": {
+      "name": "极星圣裁",
+      "icon": "Skill_S_Anastasya_01"
+    },
+    "11495": {
+      "name": "致新世界",
+      "icon": "Skill_E_Anastasya_01"
+    },
+    "1492101": {
+      "name": "煌夜的明威",
+      "icon": "UI_Talent_S_Anastasya_05"
+    },
+    "1492201": {
+      "name": "未挽的悼亡",
+      "icon": "UI_Talent_S_Anastasya_06"
+    },
+    "1492301": {
+      "name": "星耀祝礼·无染复临",
+      "icon": "UI_Talent_S_Anastasya_07"
+    },
+    "1492501": {
+      "name": "雪降的恩眷",
+      "icon": "UI_Talent_S_Anastasya_08"
+    }
+  },
+  "constellation": {
+    "1491": {
+      "name": "致往年，致未曾止熄的心",
+      "icon": "UI_Talent_S_Anastasya_01"
+    },
+    "1492": {
+      "name": "致严冬，致同饮苦寒的人",
+      "icon": "UI_Talent_S_Anastasya_02"
+    },
+    "1493": {
+      "name": "向白夜，把死难的伤烧亮",
+      "icon": "UI_Talent_U_Anastasya_01"
+    },
+    "1494": {
+      "name": "向暴君，把反抗的歌来唱",
+      "icon": "UI_Talent_S_Anastasya_03"
+    },
+    "1495": {
+      "name": "进军吧，让腐朽化作飞灰",
+      "icon": "UI_Talent_U_Anastasya_02"
+    },
+    "1496": {
+      "name": "仰望吧，无垢的黎明将升",
+      "icon": "UI_Talent_S_Anastasya_04"
+    }
+  },
+  "talent_fix": {},
+  "damage": [],
+  "buff": []
+}

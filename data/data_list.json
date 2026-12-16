@@ -505,6 +505,14 @@
       "hash": "4495fefe2ab420c7eb9bc5472c16161c"
     },
     {
+      "name": "10000136",
+      "hash": "8e4d87dfc05983d03fa31c1e08503a76"
+    },
+    {
+      "name": "10000137",
+      "hash": "019e5d4553bcc8c48fb258ad3fe96c32"
+    },
+    {
       "name": "10000140",
       "hash": "0abc474b93ebab3f1343166490e52f59"
     },
@@ -513,8 +521,16 @@
       "hash": "2c2547ce38658c61b853eb4d2fe80d86"
     },
     {
+      "name": "10000147",
+      "hash": "2513a285a8c77342caa00d8e74db6c9c"
+    },
+    {
       "name": "10000148",
       "hash": "e9c3bdc9523033b8f2738a7e37fc8422"
+    },
+    {
+      "name": "10000149",
+      "hash": "94e86921b5bc9f4180b2ff680c192ad8"
     },
     {
       "name": "10000150",
@@ -895,6 +911,10 @@
       "hash": "34dcaad292e1b362308919f461118fde"
     },
     {
+      "name": "12438",
+      "hash": "68f9e6f1df2d661afcdd86c18a298537"
+    },
+    {
       "name": "12501",
       "hash": "99801e92be269251b5273667a8f062a8"
     },
@@ -937,6 +957,10 @@
     {
       "name": "12516",
       "hash": "a675145a2a509c1eb7f91ed7860fb047"
+    },
+    {
+      "name": "12517",
+      "hash": "5cf0466045de541a95b1785e0bba1734"
     },
     {
       "name": "13101",
@@ -1331,6 +1355,10 @@
       "hash": "390535902ce4153d581f8a9fb35b540e"
     },
     {
+      "name": "14525",
+      "hash": "97ec316abe53c31457672f4ad61edf8c"
+    },
+    {
       "name": "15101",
       "hash": "fd2d2fe84902edbe2954431303c68dce"
     },
@@ -1529,6 +1557,10 @@
     {
       "name": "15516",
       "hash": "af2a2a2dc5011962cff96e7ffdc0bee2"
+    },
+    {
+      "name": "15517",
+      "hash": "c93801586000f44066db85c04f0be6bc"
     }
   ],
   "artifact": [
@@ -1783,6 +1815,14 @@
     {
       "name": "15048",
       "hash": "771ead3d24bf949f97b1aac9c8be57df"
+    },
+    {
+      "name": "15049",
+      "hash": "5e0b4cdad07b2e2c1cf65804630eee82"
+    },
+    {
+      "name": "15050",
+      "hash": "4a3c3992d17c97596de2803047d4ed33"
     }
   ],
   "data": [
@@ -1796,11 +1836,11 @@
     },
     {
       "name": "圣遗物信息",
-      "hash": "47e794671b0ddcaafa34b628c42d64b3"
+      "hash": "2978c2e9150bc1f6fee3885b143851e9"
     },
     {
       "name": "圣遗物列表",
-      "hash": "f8cc17deeaa733c2eba6f1d3b49d0fd8"
+      "hash": "f879dbf783d41a39629b6d81f3586f7c"
     },
     {
       "name": "有效词条",
@@ -1808,19 +1848,19 @@
     },
     {
       "name": "武器列表",
-      "hash": "01c19a0c8c99138d2cebb34558e6f9d6"
+      "hash": "22013b752fee88e4510fa347ea7c6f37"
     },
     {
       "name": "武器类型",
-      "hash": "1ad04c50e989c3bbc753146fe4c96df1"
+      "hash": "ba42e984a34330df129e6091f9f8ea36"
     },
     {
       "name": "类型",
-      "hash": "3d531c23ced28479cd1fe545051671c0"
+      "hash": "c3cfff2bfbaf519cc5170b27456a4de1"
     },
     {
       "name": "角色列表",
-      "hash": "4a021fae2b49680ddd84db3de865caac"
+      "hash": "0b22c8383c263b251cf2e1e4700d661a"
     },
     {
       "name": "属性Map",

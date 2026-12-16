@@ -1,0 +1,135 @@
+{
+  "id": 10000147,
+  "name": "达妮卡",
+  "element": "雷",
+  "weapon": "双手剑",
+  "rank": 5,
+  "region": "至冬",
+  "icon": {
+    "avatar": "UI_AvatarIcon_Danica",
+    "side": "UI_AvatarIcon_Side_Danica",
+    "card": "UI_AvatarIcon_Danica_Card",
+    "splash": "UI_Gacha_AvatarImg_Danica",
+    "slice": "UI_Gacha_AvatarIcon_Danica"
+  },
+  "property": [
+    {
+      "base": {
+        "propType": "FIGHT_PROP_BASE_HP",
+        "initValue": 1015.2858,
+        "type": "GROW_CURVE_HP_S5"
+      },
+      "promote": [
+        870.51575,
+        1489.0402,
+        2313.7393,
+        2932.2637,
+        3550.788,
+        4169.3125
+      ]
+    },
+    {
+      "base": {
+        "propType": "FIGHT_PROP_BASE_ATTACK",
+        "initValue": 26.2542,
+        "type": "GROW_CURVE_ATTACK_S5"
+      },
+      "promote": [
+        22.508959,
+        38.502167,
+        59.826443,
+        75.81965,
+        91.81286,
+        107.80606
+      ]
+    },
+    {
+      "base": {
+        "propType": "FIGHT_PROP_BASE_DEFENSE",
+        "initValue": 60.4283,
+        "type": "GROW_CURVE_HP_S5"
+      },
+      "promote": [
+        51.813,
+        88.6275,
+        137.7135,
+        174.528,
+        211.3425,
+        248.157
+      ]
+    },
+    {
+      "name": "FIGHT_PROP_ATTACK_PERCENT",
+      "promote": [
+        22.508959,
+        0.072,
+        0.144,
+        0.144,
+        0.216,
+        0.288
+      ]
+    }
+  ],
+  "talent": {
+    "11471": {
+      "name": "至洁典律",
+      "icon": "Skill_A_04"
+    },
+    "11472": {
+      "name": "涤尘准锚",
+      "icon": "Skill_S_Danica_01"
+    },
+    "11475": {
+      "name": "净世卫仪",
+      "icon": "Skill_E_Danica_01"
+    },
+    "1472101": {
+      "name": "古海浪的咏歌",
+      "icon": "UI_Talent_S_Danica_05"
+    },
+    "1472201": {
+      "name": "应是扫除之日",
+      "icon": "UI_Talent_S_Danica_06"
+    },
+    "1472301": {
+      "name": "星耀祝礼·纤毫不遗",
+      "icon": "UI_Talent_S_Danica_07"
+    },
+    "1472501": {
+      "name": "霜雪无犯之姿",
+      "icon": "UI_Talent_S_Danica_08"
+    }
+  },
+  "constellation": {
+    "1471": {
+      "name": "冰宫殿的奉侍",
+      "icon": "UI_Talent_S_Danica_01"
+    },
+    "1472": {
+      "name": "炽流砂的静心",
+      "icon": "UI_Talent_S_Danica_02"
+    },
+    "1473": {
+      "name": "刃林锋的游影",
+      "icon": "UI_Talent_U_Danica_02"
+    },
+    "1474": {
+      "name": "苦寒地的护持",
+      "icon": "UI_Talent_S_Danica_03"
+    },
+    "1475": {
+      "name": "纠葛场的斡旋",
+      "icon": "UI_Talent_U_Danica_01"
+    },
+    "1476": {
+      "name": "醒于晨前之星",
+      "icon": "UI_Talent_S_Danica_04"
+    }
+  },
+  "talent_fix": {
+    "11475": "净世卫仪",
+    "11472": "涤尘准锚"
+  },
+  "damage": [],
+  "buff": []
+}

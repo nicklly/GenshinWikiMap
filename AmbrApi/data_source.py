@@ -78,7 +78,7 @@ def github_requests():
     for i in data:
         try:
             url = (
-                    "https://ghproxy.net/https://raw.githubusercontent.com/wangdage12/Snap.Metadata/refs/heads/main/Genshin/CHS/Avatar/"
+                    "https://ghproxy.net/https://raw.githubusercontent.com/SnapHutaoRemasteringProject/Snap.Metadata/refs/heads/main/Genshin/CHS/Avatar/"
                     + i["name"]
             )
             resp = httpx.get(url, timeout=10, verify=False)
