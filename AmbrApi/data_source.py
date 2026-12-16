@@ -70,7 +70,7 @@ def ambr_requests(api: str):
 def github_requests():
     re = []
     data = httpx.get(
-        "https://api.github.com/repos/wangdage12/Snap.Metadata/contents/Genshin/CHS/Avatar",
+        "https://api.github.com/repos/SnapHutaoRemasteringProject/Snap.Metadata/contents/Genshin/CHS/Avatar",
        #  "https://api.github.com/repositories/506863564/contents/Genshin/CHS/Avatar",
         timeout=10,
         verify=False,
