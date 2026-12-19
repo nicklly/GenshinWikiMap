@@ -1,0 +1,11 @@
+branch:
+  - reg: '^main$'
+    buttons:
+      - name: 生成资源压缩包
+        description: 手动运行 Generate Zip File 流水线，执行 generate.py 并提交 JSON 与 ZIP 文件
+        event: web_trigger_generate_zip
+        groupName: 数据维护
+      - name: 更新游戏数据
+        description: 手动运行 Update Genshin Data 流水线，执行 main.py 并提交 JSON、JPG、PNG 文件
+        event: web_trigger_update_data
+        groupName: 数据维护

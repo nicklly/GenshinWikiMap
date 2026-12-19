@@ -1,0 +1,122 @@
+main:
+  # 对应 .github/workflows/generate_zip.yml
+  # push 时根据变更路径自动生成数据 JSON 和资源压缩包
+  push:
+    - name: Generate Zip File
+      ifModify:
+        - 'data/**.json'
+        - 'resources/**'
+        - '!resources/splash/**'
+        - '!resources/genshin_resources.zip'
+      docker:
+        image: python:3.11
+      stages:
+        - name: Install dependencies
+          script: |
+            set -eu
+            python --version
+            git --version
+            python -m pip install --upgrade pip
+            python -m pip install --no-cache-dir \
+              "Pillow==9.5.0" \
+              "pydantic==2.14.3" \
+              "ujson==5.9.0" \
+              "httpx==0.28.0"
+        - name: Generate zip files
+          script: |
+            set -eu
+            python generate.py
+            test -f resources/genshin_resources.zip
+            ls -lh resources/genshin_resources.zip resources/genshin_splash.zip data/data.zip
+        - name: Commit and push generated files
+          script: |
+            set -eu
+            git config user.name "cnb"
+            git config user.email "cnb@cnb.cool"
+            git add -A -- '*.json' '*.zip'
+            if git diff --cached --quiet; then
+              echo "没有需要提交的生成文件变更"
+              exit 0
+            fi
+            git commit -m ":wrench: 更新文件 [ci skip]"
+            auth="$(printf '%s:%s' "${CNB_TOKEN_USER_NAME:-cnb}" "${CNB_TOKEN}" | base64 | tr -d '\n')"
+            GIT_TERMINAL_PROMPT=0 git -c credential.helper= \
+              -c "http.https://cnb.cool/.extraheader=Authorization: Basic ${auth}" \
+              push -o ci.skip origin "HEAD:${CNB_BRANCH}"
+
+  # 对应 generate_zip.yml 的 workflow_dispatch
+  web_trigger_generate_zip:
+    - name: Generate Zip File (Manual)
+      docker:
+        image: python:3.11
+      stages:
+        - name: Install dependencies
+          script: |
+            set -eu
+            python --version
+            git --version
+            python -m pip install --upgrade pip
+            python -m pip install --no-cache-dir \
+              "Pillow==9.5.0" \
+              "pydantic==2.14.3" \
+              "ujson==5.9.0" \
+              "httpx==0.28.0"
+        - name: Generate zip files
+          script: |
+            set -eu
+            python generate.py
+            test -f resources/genshin_resources.zip
+            ls -lh resources/genshin_resources.zip resources/genshin_splash.zip data/data.zip
+        - name: Commit and push generated files
+          script: |
+            set -eu
+            git config user.name "cnb"
+            git config user.email "cnb@cnb.cool"
+            git add -A -- '*.json' '*.zip'
+            if git diff --cached --quiet; then
+              echo "没有需要提交的生成文件变更"
+              exit 0
+            fi
+            git commit -m ":wrench: 更新文件 [ci skip]"
+            auth="$(printf '%s:%s' "${CNB_TOKEN_USER_NAME:-cnb}" "${CNB_TOKEN}" | base64 | tr -d '\n')"
+            GIT_TERMINAL_PROMPT=0 git -c credential.helper= \
+              -c "http.https://cnb.cool/.extraheader=Authorization: Basic ${auth}" \
+              push -o ci.skip origin "HEAD:${CNB_BRANCH}"
+
+  # 对应 .github/workflows/update_data.yml
+  # 仅支持手动触发：运行 main.py 更新游戏数据，并提交 JSON/JPG/PNG 变更
+  web_trigger_update_data:
+    - name: Update Genshin Data
+      docker:
+        image: python:3.11
+      stages:
+        - name: Install dependencies
+          script: |
+            set -eu
+            python --version
+            git --version
+            python -m pip install --upgrade pip
+            python -m pip install --no-cache-dir \
+              "Pillow==9.5.0" \
+              "pydantic==2.14.3" \
+              "ujson==5.9.0" \
+              "httpx==0.28.0"
+        - name: Run update script
+          script: |
+            set -eu
+            python main.py
+        - name: Commit and push updated data
+          script: |
+            set -eu
+            git config user.name "cnb"
+            git config user.email "cnb@cnb.cool"
+            git add -A -- '*.json' '*.jpg' '*.png'
+            if git diff --cached --quiet; then
+              echo "没有需要提交的游戏数据变更"
+              exit 0
+            fi
+            git commit -m ":wrench: 更新数据 [ci skip]"
+            auth="$(printf '%s:%s' "${CNB_TOKEN_USER_NAME:-cnb}" "${CNB_TOKEN}" | base64 | tr -d '\n')"
+            GIT_TERMINAL_PROMPT=0 git -c credential.helper= \
+              -c "http.https://cnb.cool/.extraheader=Authorization: Basic ${auth}" \
+              push -o ci.skip origin "HEAD:${CNB_BRANCH}"
