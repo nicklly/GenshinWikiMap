@@ -1,0 +1,136 @@
+{
+  "id": 20090101,
+  "name": "冰结镜映体",
+  "type": "元素生命",
+  "icon": "UI_MonsterIcon_Crystalian_01",
+  "route": "Icebound Reflection",
+  "title": "冰结镜映体",
+  "specialName": "无神智的游荡者",
+  "description": "于特殊的冰雪中生长而出的奇特魔物。\\n自相当久远的过去，某种残存于至冬的伟大力量令风雪之中生长出此等魔物，只是不知为何，本应随着身躯成长一同诞生的意志却并未自冰雪的身躯深处浮现。或许是因为令其生命能够诞生的意志已死去太久所致吧。",
+  "entries": {
+    "20090101": {
+      "id": 20090101,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010016,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010016,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 122.256,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 62.8,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.3,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112158": {
+          "name": "雪结片心",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112158",
+          "count": "5.252"
+        },
+        "112159": {
+          "name": "雪结镜心",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112159",
+          "count": "1.4"
+        },
+        "112160": {
+          "name": "雪结无明心",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112160",
+          "count": "0.35"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    }
+  },
+  "tips": {
+    "311401": {
+      "images": [
+        "UI_Tutorial_256"
+      ],
+      "description": "因特殊的冰雪凝结而成的冰雪魔物。\\n在星烁反应的影响下，冰结镜映体将不再免疫冰元素伤害，并失去自身的冰元素附着。"
+    }
+  }
+}

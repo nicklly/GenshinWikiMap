@@ -1,0 +1,444 @@
+{
+  "id": 25130101,
+  "name": "持戟羽骑士",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Human_Girl_Vila_Glaive",
+  "route": "Winged Halberd-Knight",
+  "title": "灵翼飞旋的风仙",
+  "specialName": "持戟羽骑士",
+  "description": "生有双翼，能于空中飞行的风仙。\\n根据记载，风仙一族曾于女皇登基后的百年中经历过了不少动荡的时期。其中，据说有不满女皇针对妖精贵族的政策而掀起小规模叛乱的妖灵。\\n叛乱倒是很快就被平息，不过发起叛乱的是昔日风仙贵族的后裔，这件事一度导致了风仙族群的大规模分化。",
+  "entries": {
+    "25130101": {
+      "id": 25130101,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 20.376,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 27.632,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004171,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.2,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "1.26"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.336"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.084"
+        }
+      }
+    },
+    "25130102": {
+      "id": 25130102,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护3.5",
+          "description": "TPS-通用词缀-受击保护3.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv1"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 5.486268,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 49.564125,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004171,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.2,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "25130103": {
+      "id": 25130103,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-指挥",
+          "description": "风仙队长词缀-根据周边士兵数量决定是否释放指挥技能",
+          "abilityName": [
+            "Monster_Vila_Order_CommandManager"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-射击指令",
+          "description": "风仙队长词缀-处理射击指令逻辑",
+          "abilityName": [
+            "Monster_Vila_Order_Shoot"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-近战指令",
+          "description": "风仙队长词缀-处理近战指令逻辑",
+          "abilityName": [
+            "Monster_Vila_Order_Melee"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-射击强化",
+          "description": "风仙队长词缀-强化射击技能",
+          "abilityName": [
+            "Monster_Vila_Glaive_LeaderShootAttack"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 81.504,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 34.54,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004171,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.2,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "25130104": {
+      "id": 25130104,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护3.5",
+          "description": "TPS-通用词缀-受击保护3.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv1"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-指挥",
+          "description": "风仙队长词缀-根据周边士兵数量决定是否释放指挥技能",
+          "abilityName": [
+            "Monster_Vila_Order_CommandManager"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-射击指令",
+          "description": "风仙队长词缀-处理射击指令逻辑",
+          "abilityName": [
+            "Monster_Vila_Order_Shoot"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-近战指令",
+          "description": "风仙队长词缀-处理近战指令逻辑",
+          "abilityName": [
+            "Monster_Vila_Order_Melee"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙队长怪词缀-射击强化",
+          "description": "风仙队长词缀-强化射击技能",
+          "abilityName": [
+            "Monster_Vila_Glaive_LeaderShootAttack"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 风仙通用词缀-关闭移动和闪避",
+          "description": "风仙通用词缀-关闭移动和闪避",
+          "abilityName": [
+            "Monster_Vila_BanMovement"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 164.58804,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 81.104935,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004171,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.2,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "25130192": {
+      "id": 25130192,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 51.51695,
+          "type": "GROW_CURVE_ACTIVITY_HP_1"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 77.329025,
+          "type": "GROW_CURVE_ACTIVITY_ATTACK_1"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004171,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "310801": {
+      "images": [
+        "UI_Tutorial_250"
+      ],
+      "description": "在至冬，许多敌人会被星烁反应影响，甚至无法顺利释放部分技能。\\n利用星烁反应，让战斗向着更有利的方向发展吧！"
+    }
+  }
+}

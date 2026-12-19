@@ -8,7 +8,8 @@
         "5UI_AvatarIcon_Tartaglia-达达利亚",
         "4UI_AvatarIcon_Diona-迪奥娜",
         "4UI_AvatarIcon_Sucrose-砂糖",
-        "5UI_AvatarIcon_Aloy-埃洛伊"
+        "5UI_AvatarIcon_Aloy-埃洛伊",
+        "5UI_AvatarIcon_Varka-法尔伽"
       ],
       "「繁荣」的哲学-UI_ItemIcon_104312": [
         "5UI_AvatarIcon_Xiao-魈",
@@ -16,20 +17,43 @@
         "5UI_AvatarIcon_Qiqi-七七",
         "5UI_AvatarIcon_Keqing-刻晴",
         "5UI_AvatarIcon_Yelan-夜兰",
-        "5UI_AvatarIcon_Shenhe-申鹤"
+        "5UI_AvatarIcon_Shenhe-申鹤",
+        "4UI_AvatarIcon_Gaming-嘉明"
       ],
       "「浮世」的哲学-UI_ItemIcon_104322": [
         "5UI_AvatarIcon_Yoimiya-宵宫",
         "4UI_AvatarIcon_Tohma-托马",
         "5UI_AvatarIcon_Kokomi-珊瑚宫心海",
         "4UI_AvatarIcon_Heizo-鹿野院平藏",
-        "4UI_AvatarIcon_Momoka-绮良良"
+        "4UI_AvatarIcon_Momoka-绮良良",
+        "5UI_AvatarIcon_Mizuki-梦见月瑞希"
       ],
       "「诤言」的哲学-UI_ItemIcon_104331": [
         "5UI_AvatarIcon_Tighnari-提纳里",
         "5UI_AvatarIcon_Cyno-赛诺",
         "4UI_AvatarIcon_Candace-坎蒂丝",
         "4UI_AvatarIcon_Faruzan-珐露珊"
+      ],
+      "「公平」的哲学-UI_ItemIcon_104340": [
+        "5UI_AvatarIcon_Liney-林尼",
+        "5UI_AvatarIcon_Neuvillette-那维莱特",
+        "5UI_AvatarIcon_Navia-娜维娅",
+        "5UI_AvatarIcon_Sigewinne-希格雯"
+      ],
+      "「角逐」的哲学-UI_ItemIcon_104349": [
+        "5UI_AvatarIcon_Mualani-玛拉妮",
+        "5UI_AvatarIcon_Mavuika-玛薇卡",
+        "4UI_AvatarIcon_Iansan-伊安珊",
+        "5UI_AvatarIcon_SkirkNew-丝柯克"
+      ],
+      "「月光」的哲学-UI_ItemIcon_104358": [
+        "5UI_AvatarIcon_Lauma-菈乌玛",
+        "5UI_AvatarIcon_Columbina-哥伦比娅"
+      ],
+      "「慈爱」的哲学-UI_ItemIcon_104367": [
+        "5UI_AvatarIcon_Mitya-米提亚",
+        "5UI_AvatarIcon_Anastasya-安娜丝塔夏",
+        "5UI_AvatarIcon_Odette-奥黛塔"
       ]
     },
     "周二": {
@@ -40,7 +64,9 @@
         "4UI_AvatarIcon_Bennett-班尼特",
         "4UI_AvatarIcon_Noel-诺艾尔",
         "5UI_AvatarIcon_Mona-莫娜",
-        "5UI_AvatarIcon_Eula-优菈"
+        "5UI_AvatarIcon_Eula-优菈",
+        "5UI_AvatarIcon_Lohen-洛恩",
+        "4UI_AvatarIcon_Prune-布伦妮"
       ],
       "「勤劳」的哲学-UI_ItemIcon_104315": [
         "4UI_AvatarIcon_Xiangling-香菱",
@@ -49,7 +75,8 @@
         "5UI_AvatarIcon_Hutao-胡桃",
         "5UI_AvatarIcon_Kazuha-枫原万叶",
         "4UI_AvatarIcon_Yunjin-云堇",
-        "4UI_AvatarIcon_Yaoyao-瑶瑶"
+        "4UI_AvatarIcon_Yaoyao-瑶瑶",
+        "4UI_AvatarIcon_Lanyan-蓝砚"
       ],
       "「风雅」的哲学-UI_ItemIcon_104325": [
         "5UI_AvatarIcon_Ayaka-神里绫华",
@@ -64,6 +91,29 @@
         "4UI_AvatarIcon_Layla-莱依拉",
         "5UI_AvatarIcon_Alhatham-艾尔海森",
         "4UI_AvatarIcon_Kaveh-卡维"
+      ],
+      "「正义」的哲学-UI_ItemIcon_104343": [
+        "4UI_AvatarIcon_Freminet-菲米尼",
+        "4UI_AvatarIcon_Charlotte-夏洛蒂",
+        "5UI_AvatarIcon_Furina-芙宁娜",
+        "5UI_AvatarIcon_Clorinde-克洛琳德",
+        "5UI_AvatarIcon_Escoffier-爱可菲"
+      ],
+      "「焚燔」的哲学-UI_ItemIcon_104352": [
+        "5UI_AvatarIcon_Kinich-基尼奇",
+        "5UI_AvatarIcon_Xilonen-希诺宁",
+        "4UI_AvatarIcon_Olorun-欧洛伦",
+        "5UI_AvatarIcon_Citlali-茜特菈莉"
+      ],
+      "「乐园」的哲学-UI_ItemIcon_104361": [
+        "4UI_AvatarIcon_Aino-爱诺",
+        "5UI_AvatarIcon_Nefer-奈芙尔",
+        "4UI_AvatarIcon_Illuga-叶洛亚",
+        "5UI_AvatarIcon_Nicole-尼可"
+      ],
+      "「坚忍」的哲学-UI_ItemIcon_104370": [
+        "5UI_AvatarIcon_Vodyanitsa-沃雅妮莎",
+        "4UI_AvatarIcon_Alyosha-阿罗夏"
       ]
     },
     "周三": {
@@ -74,7 +124,9 @@
         "4UI_AvatarIcon_Fischl-菲谢尔",
         "5UI_AvatarIcon_Albedo-阿贝多",
         "4UI_AvatarIcon_Rosaria-罗莎莉亚",
-        "4UI_AvatarIcon_Mika-米卡"
+        "4UI_AvatarIcon_Mika-米卡",
+        "4UI_AvatarIcon_Dahlia-塔利雅",
+        "5UI_AvatarIcon_Durin-杜林"
       ],
       "「黄金」的哲学-UI_ItemIcon_104318": [
         "4UI_AvatarIcon_Beidou-北斗",
@@ -82,19 +134,48 @@
         "5UI_AvatarIcon_Zhongli-钟离",
         "4UI_AvatarIcon_Xinyan-辛焱",
         "4UI_AvatarIcon_Feiyan-烟绯",
-        "5UI_AvatarIcon_Baizhuer-白术"
+        "5UI_AvatarIcon_Baizhuer-白术",
+        "5UI_AvatarIcon_Liuyun-闲云",
+        "5UI_AvatarIcon_Zibai-兹白"
       ],
       "「天光」的哲学-UI_ItemIcon_104328": [
         "5UI_AvatarIcon_Shougun-雷电将军",
         "4UI_AvatarIcon_Sayu-早柚",
         "4UI_AvatarIcon_Gorou-五郎",
-        "5UI_AvatarIcon_Yae-八重神子"
+        "5UI_AvatarIcon_Yae-八重神子",
+        "5UI_AvatarIcon_Chiori-千织"
       ],
       "「笃行」的哲学-UI_ItemIcon_104337": [
         "4UI_AvatarIcon_Collei-柯莱",
         "5UI_AvatarIcon_Nilou-妮露",
         "5UI_AvatarIcon_Wanderer-流浪者",
-        "5UI_AvatarIcon_Dehya-迪希雅"
+        "5UI_AvatarIcon_Dehya-迪希雅",
+        "4UI_AvatarIcon_Sethos-赛索斯"
+      ],
+      "「秩序」的哲学-UI_ItemIcon_104346": [
+        "4UI_AvatarIcon_Linette-琳妮特",
+        "5UI_AvatarIcon_Wriothesley-莱欧斯利",
+        "4UI_AvatarIcon_Chevreuse-夏沃蕾",
+        "5UI_AvatarIcon_Arlecchino-阿蕾奇诺",
+        "5UI_AvatarIcon_Emilie-艾梅莉埃"
+      ],
+      "「纷争」的哲学-UI_ItemIcon_104355": [
+        "4UI_AvatarIcon_Kachina-卡齐娜",
+        "5UI_AvatarIcon_Chasca-恰斯卡",
+        "5UI_AvatarIcon_Varesa-瓦雷莎",
+        "4UI_AvatarIcon_Ifa-伊法",
+        "5UI_AvatarIcon_Ineffa-伊涅芙"
+      ],
+      "「浪迹」的哲学-UI_ItemIcon_104364": [
+        "5UI_AvatarIcon_Flins-菲林斯",
+        "4UI_AvatarIcon_Jahoda-雅珂达",
+        "5UI_AvatarIcon_Linnea-莉奈娅",
+        "5UI_AvatarIcon_MarionetteNew-桑多涅"
+      ],
+      "「荣光」的哲学-UI_ItemIcon_104373": [
+        "4UI_AvatarIcon_Valeriy-瓦列里",
+        "5UI_AvatarIcon_Vesna-薇斯纳",
+        "5UI_AvatarIcon_Danica-达妮卡"
       ]
     },
     "周四": {
@@ -105,7 +186,8 @@
         "5UI_AvatarIcon_Tartaglia-达达利亚",
         "4UI_AvatarIcon_Diona-迪奥娜",
         "4UI_AvatarIcon_Sucrose-砂糖",
-        "5UI_AvatarIcon_Aloy-埃洛伊"
+        "5UI_AvatarIcon_Aloy-埃洛伊",
+        "5UI_AvatarIcon_Varka-法尔伽"
       ],
       "「繁荣」的哲学-UI_ItemIcon_104312": [
         "5UI_AvatarIcon_Xiao-魈",
@@ -113,20 +195,43 @@
         "5UI_AvatarIcon_Qiqi-七七",
         "5UI_AvatarIcon_Keqing-刻晴",
         "5UI_AvatarIcon_Yelan-夜兰",
-        "5UI_AvatarIcon_Shenhe-申鹤"
+        "5UI_AvatarIcon_Shenhe-申鹤",
+        "4UI_AvatarIcon_Gaming-嘉明"
       ],
       "「浮世」的哲学-UI_ItemIcon_104322": [
         "5UI_AvatarIcon_Yoimiya-宵宫",
         "4UI_AvatarIcon_Tohma-托马",
         "5UI_AvatarIcon_Kokomi-珊瑚宫心海",
         "4UI_AvatarIcon_Heizo-鹿野院平藏",
-        "4UI_AvatarIcon_Momoka-绮良良"
+        "4UI_AvatarIcon_Momoka-绮良良",
+        "5UI_AvatarIcon_Mizuki-梦见月瑞希"
       ],
       "「诤言」的哲学-UI_ItemIcon_104331": [
         "5UI_AvatarIcon_Tighnari-提纳里",
         "5UI_AvatarIcon_Cyno-赛诺",
         "4UI_AvatarIcon_Candace-坎蒂丝",
         "4UI_AvatarIcon_Faruzan-珐露珊"
+      ],
+      "「公平」的哲学-UI_ItemIcon_104340": [
+        "5UI_AvatarIcon_Liney-林尼",
+        "5UI_AvatarIcon_Neuvillette-那维莱特",
+        "5UI_AvatarIcon_Navia-娜维娅",
+        "5UI_AvatarIcon_Sigewinne-希格雯"
+      ],
+      "「角逐」的哲学-UI_ItemIcon_104349": [
+        "5UI_AvatarIcon_Mualani-玛拉妮",
+        "5UI_AvatarIcon_Mavuika-玛薇卡",
+        "4UI_AvatarIcon_Iansan-伊安珊",
+        "5UI_AvatarIcon_SkirkNew-丝柯克"
+      ],
+      "「月光」的哲学-UI_ItemIcon_104358": [
+        "5UI_AvatarIcon_Lauma-菈乌玛",
+        "5UI_AvatarIcon_Columbina-哥伦比娅"
+      ],
+      "「慈爱」的哲学-UI_ItemIcon_104367": [
+        "5UI_AvatarIcon_Mitya-米提亚",
+        "5UI_AvatarIcon_Anastasya-安娜丝塔夏",
+        "5UI_AvatarIcon_Odette-奥黛塔"
       ]
     },
     "周五": {
@@ -137,7 +242,9 @@
         "4UI_AvatarIcon_Bennett-班尼特",
         "4UI_AvatarIcon_Noel-诺艾尔",
         "5UI_AvatarIcon_Mona-莫娜",
-        "5UI_AvatarIcon_Eula-优菈"
+        "5UI_AvatarIcon_Eula-优菈",
+        "5UI_AvatarIcon_Lohen-洛恩",
+        "4UI_AvatarIcon_Prune-布伦妮"
       ],
       "「勤劳」的哲学-UI_ItemIcon_104315": [
         "4UI_AvatarIcon_Xiangling-香菱",
@@ -146,7 +253,8 @@
         "5UI_AvatarIcon_Hutao-胡桃",
         "5UI_AvatarIcon_Kazuha-枫原万叶",
         "4UI_AvatarIcon_Yunjin-云堇",
-        "4UI_AvatarIcon_Yaoyao-瑶瑶"
+        "4UI_AvatarIcon_Yaoyao-瑶瑶",
+        "4UI_AvatarIcon_Lanyan-蓝砚"
       ],
       "「风雅」的哲学-UI_ItemIcon_104325": [
         "5UI_AvatarIcon_Ayaka-神里绫华",
@@ -161,6 +269,29 @@
         "4UI_AvatarIcon_Layla-莱依拉",
         "5UI_AvatarIcon_Alhatham-艾尔海森",
         "4UI_AvatarIcon_Kaveh-卡维"
+      ],
+      "「正义」的哲学-UI_ItemIcon_104343": [
+        "4UI_AvatarIcon_Freminet-菲米尼",
+        "4UI_AvatarIcon_Charlotte-夏洛蒂",
+        "5UI_AvatarIcon_Furina-芙宁娜",
+        "5UI_AvatarIcon_Clorinde-克洛琳德",
+        "5UI_AvatarIcon_Escoffier-爱可菲"
+      ],
+      "「焚燔」的哲学-UI_ItemIcon_104352": [
+        "5UI_AvatarIcon_Kinich-基尼奇",
+        "5UI_AvatarIcon_Xilonen-希诺宁",
+        "4UI_AvatarIcon_Olorun-欧洛伦",
+        "5UI_AvatarIcon_Citlali-茜特菈莉"
+      ],
+      "「乐园」的哲学-UI_ItemIcon_104361": [
+        "4UI_AvatarIcon_Aino-爱诺",
+        "5UI_AvatarIcon_Nefer-奈芙尔",
+        "4UI_AvatarIcon_Illuga-叶洛亚",
+        "5UI_AvatarIcon_Nicole-尼可"
+      ],
+      "「坚忍」的哲学-UI_ItemIcon_104370": [
+        "5UI_AvatarIcon_Vodyanitsa-沃雅妮莎",
+        "4UI_AvatarIcon_Alyosha-阿罗夏"
       ]
     },
     "周六": {
@@ -171,7 +302,9 @@
         "4UI_AvatarIcon_Fischl-菲谢尔",
         "5UI_AvatarIcon_Albedo-阿贝多",
         "4UI_AvatarIcon_Rosaria-罗莎莉亚",
-        "4UI_AvatarIcon_Mika-米卡"
+        "4UI_AvatarIcon_Mika-米卡",
+        "4UI_AvatarIcon_Dahlia-塔利雅",
+        "5UI_AvatarIcon_Durin-杜林"
       ],
       "「黄金」的哲学-UI_ItemIcon_104318": [
         "4UI_AvatarIcon_Beidou-北斗",
@@ -179,19 +312,48 @@
         "5UI_AvatarIcon_Zhongli-钟离",
         "4UI_AvatarIcon_Xinyan-辛焱",
         "4UI_AvatarIcon_Feiyan-烟绯",
-        "5UI_AvatarIcon_Baizhuer-白术"
+        "5UI_AvatarIcon_Baizhuer-白术",
+        "5UI_AvatarIcon_Liuyun-闲云",
+        "5UI_AvatarIcon_Zibai-兹白"
       ],
       "「天光」的哲学-UI_ItemIcon_104328": [
         "5UI_AvatarIcon_Shougun-雷电将军",
         "4UI_AvatarIcon_Sayu-早柚",
         "4UI_AvatarIcon_Gorou-五郎",
-        "5UI_AvatarIcon_Yae-八重神子"
+        "5UI_AvatarIcon_Yae-八重神子",
+        "5UI_AvatarIcon_Chiori-千织"
       ],
       "「笃行」的哲学-UI_ItemIcon_104337": [
         "4UI_AvatarIcon_Collei-柯莱",
         "5UI_AvatarIcon_Nilou-妮露",
         "5UI_AvatarIcon_Wanderer-流浪者",
-        "5UI_AvatarIcon_Dehya-迪希雅"
+        "5UI_AvatarIcon_Dehya-迪希雅",
+        "4UI_AvatarIcon_Sethos-赛索斯"
+      ],
+      "「秩序」的哲学-UI_ItemIcon_104346": [
+        "4UI_AvatarIcon_Linette-琳妮特",
+        "5UI_AvatarIcon_Wriothesley-莱欧斯利",
+        "4UI_AvatarIcon_Chevreuse-夏沃蕾",
+        "5UI_AvatarIcon_Arlecchino-阿蕾奇诺",
+        "5UI_AvatarIcon_Emilie-艾梅莉埃"
+      ],
+      "「纷争」的哲学-UI_ItemIcon_104355": [
+        "4UI_AvatarIcon_Kachina-卡齐娜",
+        "5UI_AvatarIcon_Chasca-恰斯卡",
+        "5UI_AvatarIcon_Varesa-瓦雷莎",
+        "4UI_AvatarIcon_Ifa-伊法",
+        "5UI_AvatarIcon_Ineffa-伊涅芙"
+      ],
+      "「浪迹」的哲学-UI_ItemIcon_104364": [
+        "5UI_AvatarIcon_Flins-菲林斯",
+        "4UI_AvatarIcon_Jahoda-雅珂达",
+        "5UI_AvatarIcon_Linnea-莉奈娅",
+        "5UI_AvatarIcon_MarionetteNew-桑多涅"
+      ],
+      "「荣光」的哲学-UI_ItemIcon_104373": [
+        "4UI_AvatarIcon_Valeriy-瓦列里",
+        "5UI_AvatarIcon_Vesna-薇斯纳",
+        "5UI_AvatarIcon_Danica-达妮卡"
       ]
     }
   },
@@ -203,11 +365,14 @@
         "4UI_EquipIcon_Sword_Theocrat-宗室长剑",
         "4UI_EquipIcon_Sword_Outlaw-暗巷闪光",
         "4UI_EquipIcon_Sword_Opus-辰砂之纺锤",
+        "4UI_EquipIcon_Sword_Boreas-狼牙",
         "5UI_EquipIcon_Sword_Falcon-风鹰剑",
+        "5UI_EquipIcon_Sword_Motsognir-黑蚀",
         "3UI_EquipIcon_Claymore_Glaive-铁影阔剑",
         "4UI_EquipIcon_Claymore_Troupe-钟剑",
         "4UI_EquipIcon_Claymore_Dragonfell-雪葬的星银",
         "5UI_EquipIcon_Claymore_Widsith-松籁响起之时",
+        "5UI_EquipIcon_Pole_Carbine-灾悔",
         "3UI_EquipIcon_Catalyst_Intro-魔导绪论",
         "4UI_EquipIcon_Catalyst_Zephyrus-西风秘典",
         "4UI_EquipIcon_Catalyst_Theocrat-宗室秘法录",
@@ -217,6 +382,7 @@
         "4UI_EquipIcon_Bow_Nachtblind-幽夜华尔兹"
       ],
       "孤云寒林的神体-UI_ItemIcon_114016": [
+        "3UI_EquipIcon_Sword_Darker-暗铁剑",
         "4UI_EquipIcon_Sword_Rockkiller-匣里龙吟",
         "4UI_EquipIcon_Sword_Blackrock-黑岩长剑",
         "5UI_EquipIcon_Sword_Kunwu-斫峰之刃",
@@ -228,6 +394,7 @@
         "3UI_EquipIcon_Catalyst_Jade-翡玉法球",
         "4UI_EquipIcon_Catalyst_Resurrection-匣里日月",
         "4UI_EquipIcon_Catalyst_Blackrock-黑岩绯玉",
+        "4UI_EquipIcon_Catalyst_Yue-遗祀玉珑",
         "5UI_EquipIcon_Catalyst_Morax-碧落之珑",
         "3UI_EquipIcon_Bow_Sling-弹弓",
         "4UI_EquipIcon_Bow_Recluse-弓藏",
@@ -237,6 +404,7 @@
       "远海夷地的金枝-UI_ItemIcon_114028": [
         "4UI_EquipIcon_Sword_Bakufu-天目影打刀",
         "5UI_EquipIcon_Sword_Narukami-雾切之回光",
+        "5UI_EquipIcon_Sword_Needle-有乐御簾切",
         "4UI_EquipIcon_Claymore_Maria-恶王丸",
         "4UI_EquipIcon_Catalyst_Bakufu-白辰之环",
         "4UI_EquipIcon_Catalyst_Jyanome-证誓之明瞳",
@@ -248,7 +416,46 @@
         "5UI_EquipIcon_Sword_Deshret-圣显之钥",
         "5UI_EquipIcon_Sword_Ayus-裁叶萃光",
         "4UI_EquipIcon_Claymore_Arakalari-森林王器",
+        "4UI_EquipIcon_Pole_Caduceus-沙中伟贤的对答",
+        "4UI_EquipIcon_Catalyst_SandMemoria-群王局戏",
         "4UI_EquipIcon_Bow_Ibis-鹮穿之喙"
+      ],
+      "悠古弦音的回响-UI_ItemIcon_114052": [
+        "4UI_EquipIcon_Sword_Machination-灰河渡手",
+        "4UI_EquipIcon_Sword_Purewill-水仙十字之剑",
+        "5UI_EquipIcon_Sword_Estoc-赦罪",
+        "5UI_EquipIcon_Claymore_GoldenVerdict-裁断",
+        "4UI_EquipIcon_Pole_Mechanic-勘探钻机",
+        "4UI_EquipIcon_Bow_Vorpal-静谧之曲",
+        "4UI_EquipIcon_Bow_Mechanic-测距规",
+        "4UI_EquipIcon_Bow_Stinger-冷寂迸音",
+        "5UI_EquipIcon_Bow_Pledge-最初的大魔术"
+      ],
+      "贡祭炽心的荣膺-UI_ItemIcon_114064": [
+        "4UI_EquipIcon_Sword_Umpakati-弥坚骨",
+        "4UI_EquipIcon_Sword_Isikhulu-息燧之笛",
+        "4UI_EquipIcon_Sword_SerpentTooth-熔猎异端之刃",
+        "4UI_EquipIcon_Claymore_Isikhulu-撼地者",
+        "4UI_EquipIcon_Claymore_NatlanEventVennessa-炎烈狮牙",
+        "5UI_EquipIcon_Claymore_RadianceSword-焚曜千阳",
+        "5UI_EquipIcon_Pole_Perdix-支离轮光",
+        "4UI_EquipIcon_Catalyst_Umpakati-乘浪的回旋",
+        "5UI_EquipIcon_Catalyst_MechaPufferfish-冲浪时光"
+      ],
+      "奇巧秘器的真愿-UI_ItemIcon_114076": [
+        "4UI_EquipIcon_Sword_Ilmarinen-谧音吹哨",
+        "4UI_EquipIcon_Catalyst_Ilmarinen-乌髓孑灯",
+        "4UI_EquipIcon_Catalyst_Ziedas-霜辰",
+        "5UI_EquipIcon_Catalyst_MenulisRing-纺夜天镜",
+        "5UI_EquipIcon_Catalyst_FairyGarden-尘光七谕"
+      ],
+      "苍星军势的征服-UI_ItemIcon_114088": [
+        "4UI_EquipIcon_Sword_GlintstoneSword-引火之源",
+        "5UI_EquipIcon_Sword_Samosvist-蝶变",
+        "4UI_EquipIcon_Claymore_GlintstoneClaymore-救赎之斩",
+        "5UI_EquipIcon_Claymore_Anchor-春潮",
+        "4UI_EquipIcon_Catalyst_GlintstoneCatalyst-寸心余响",
+        "4UI_EquipIcon_Bow_GlintstoneBow-霜雪誓约"
       ]
     },
     "周二": {
@@ -261,6 +468,7 @@
         "3UI_EquipIcon_Claymore_Siegfry-沐浴龙血的剑",
         "4UI_EquipIcon_Claymore_Fossil-祭礼大剑",
         "5UI_EquipIcon_Claymore_Dvalin-天空之傲",
+        "5UI_EquipIcon_Claymore_EnsisAquilonis-狼的武功歌",
         "4UI_EquipIcon_Pole_Gladiator-决斗之枪",
         "4UI_EquipIcon_Pole_Everfrost-龙脊长枪",
         "4UI_EquipIcon_Pole_Windvane-风信之锋",
@@ -268,6 +476,7 @@
         "4UI_EquipIcon_Catalyst_Troupe-流浪乐章",
         "4UI_EquipIcon_Catalyst_Outlaw-暗巷的酒与诗",
         "4UI_EquipIcon_Catalyst_Ludiharpastum-嘟嘟可故事集",
+        "4UI_EquipIcon_Catalyst_DandelionPoem-无垠蔚蓝之歌",
         "5UI_EquipIcon_Catalyst_Dvalin-天空之卷",
         "3UI_EquipIcon_Bow_Arjuna-神射手之誓",
         "4UI_EquipIcon_Bow_Fossil-祭礼弓",
@@ -290,6 +499,7 @@
         "3UI_EquipIcon_Catalyst_Phoney-甲级宝珏",
         "4UI_EquipIcon_Catalyst_Proto-试作金珀",
         "4UI_EquipIcon_Catalyst_Truelens-昭心",
+        "5UI_EquipIcon_Catalyst_MountainGale-鹤鸣余音",
         "3UI_EquipIcon_Bow_Msg-信使",
         "4UI_EquipIcon_Bow_Proto-试作澹月"
       ],
@@ -298,17 +508,53 @@
         "5UI_EquipIcon_Sword_Amenoma-波乱月白经津",
         "4UI_EquipIcon_Claymore_Bakufu-桂木斩长正",
         "5UI_EquipIcon_Claymore_Itadorimaru-赤角石溃杵",
+        "5UI_EquipIcon_Catalyst_SakuraFan-寝正月初晴",
         "4UI_EquipIcon_Bow_Bakufu-破魔之弓",
         "4UI_EquipIcon_Bow_Predator-掠食者",
         "4UI_EquipIcon_Bow_Maria-曚云之月",
         "5UI_EquipIcon_Bow_Narukami-飞雷之弦振"
       ],
       "绿洲花园的真谛-UI_ItemIcon_114044": [
+        "4UI_EquipIcon_Claymore_BeastTamer-聊聊棒",
         "4UI_EquipIcon_Pole_Arakalari-贯月矢",
         "5UI_EquipIcon_Pole_Deshret-赤沙之杖",
         "4UI_EquipIcon_Catalyst_Pleroma-流浪的晚星",
         "4UI_EquipIcon_Catalyst_Arakalari-盈满之实",
-        "5UI_EquipIcon_Catalyst_Ayus-千夜浮梦"
+        "5UI_EquipIcon_Catalyst_Ayus-千夜浮梦",
+        "5UI_EquipIcon_Catalyst_Sistrum-真语秘匣"
+      ],
+      "纯圣露滴的真粹-UI_ItemIcon_114056": [
+        "4UI_EquipIcon_Sword_Vorpal-海渊终曲",
+        "4UI_EquipIcon_Sword_Mechanic-船坞长剑",
+        "5UI_EquipIcon_Sword_Regalis-静水流涌之辉",
+        "4UI_EquipIcon_Claymore_EscapeWheel-金律铸影",
+        "5UI_EquipIcon_Pole_Trident-香韵奏者",
+        "4UI_EquipIcon_Catalyst_Vorpal-纯水流华",
+        "5UI_EquipIcon_Catalyst_Iudex-万世流涌大典",
+        "5UI_EquipIcon_Bow_Arcdange-白雨心弦"
+      ],
+      "谵妄圣主的神面-UI_ItemIcon_114068": [
+        "4UI_EquipIcon_Sword_SacrificialNgombe-厄水之祸",
+        "4UI_EquipIcon_Claymore_Polilith-拾慧铸熔",
+        "5UI_EquipIcon_Claymore_EmeraldSword-山王长牙",
+        "4UI_EquipIcon_Pole_Umpakati-镇山之钉",
+        "4UI_EquipIcon_Pole_Isikhulu-虹的行迹",
+        "4UI_EquipIcon_Catalyst_Isikhulu-木棉之环",
+        "5UI_EquipIcon_Catalyst_Figurines-祭星者之望",
+        "5UI_EquipIcon_Catalyst_VaresaTransformer-溢彩心念"
+      ],
+      "长夜燧火的烈辉-UI_ItemIcon_114080": [
+        "4UI_EquipIcon_Pole_Ilmarinen-掘金之锹",
+        "4UI_EquipIcon_Pole_Krivule-圣祭者的辉杖",
+        "5UI_EquipIcon_Pole_TummaLyhty-血染荒城",
+        "4UI_EquipIcon_Bow_Ilmarinen-罗网勾针",
+        "5UI_EquipIcon_Bow_Alkonost-霜结的誓金枝"
+      ],
+      "藏窖灵浆的恣意-UI_ItemIcon_114092": [
+        "4UI_EquipIcon_Sword_SpikedStake-新枝",
+        "5UI_EquipIcon_Sword_Swanlake-白湖冬羽",
+        "4UI_EquipIcon_Pole_FaesCrystalle-寒息",
+        "5UI_EquipIcon_Catalyst_Bludnye-漩流颂歌"
       ]
     },
     "周三": {
@@ -333,11 +579,14 @@
         "4UI_EquipIcon_Bow_Theocrat-宗室长弓",
         "4UI_EquipIcon_Bow_Outlaw-暗巷猎手",
         "4UI_EquipIcon_Bow_Fleurfair-风花之颂",
-        "5UI_EquipIcon_Bow_Amos-阿莫斯之弓"
+        "5UI_EquipIcon_Bow_Amos-阿莫斯之弓",
+        "5UI_EquipIcon_Bow_Arianna-黎明破晓之史"
       ],
       "漆黑陨铁的一块-UI_ItemIcon_114024": [
         "3UI_EquipIcon_Sword_Mitsurugi-飞天御剑",
         "4UI_EquipIcon_Sword_Exotic-铁蜂刺",
+        "4UI_EquipIcon_Sword_Fajian-银釭",
+        "5UI_EquipIcon_Sword_SilverwareSaw-朏魄含光",
         "3UI_EquipIcon_Claymore_Mitsurugi-飞天大御剑",
         "4UI_EquipIcon_Claymore_Proto-试作古华",
         "4UI_EquipIcon_Claymore_Kione-螭骨剑",
@@ -350,13 +599,16 @@
         "4UI_EquipIcon_Catalyst_Exotic-万国诸海图谱",
         "5UI_EquipIcon_Catalyst_Kunwu-尘世之锁",
         "4UI_EquipIcon_Bow_Exotic-钢轮弓",
-        "4UI_EquipIcon_Bow_Fallensun-落霞"
+        "4UI_EquipIcon_Bow_Fallensun-落霞",
+        "4UI_EquipIcon_Bow_Ultimatum-筑云",
+        "4UI_EquipIcon_Bow_ShatteredMirror-悬黎千钧"
       ],
       "今昔剧画之鬼人-UI_ItemIcon_114036": [
         "4UI_EquipIcon_Sword_Youtou-笼钓瓶一心",
         "4UI_EquipIcon_Pole_Bakufu-喜多院十文字",
         "4UI_EquipIcon_Pole_Mori-「渔获」",
         "4UI_EquipIcon_Pole_Maria-断浪长鳍",
+        "4UI_EquipIcon_Pole_Aoandon-且住亭御咄",
         "5UI_EquipIcon_Pole_Narukami-薙草之稻光",
         "5UI_EquipIcon_Catalyst_Narukami-神乐之真意",
         "5UI_EquipIcon_Bow_Worldbane-冬极白星"
@@ -367,7 +619,42 @@
         "5UI_EquipIcon_Catalyst_Alaya-图莱杜拉的回忆",
         "4UI_EquipIcon_Bow_Arakalari-王下近侍",
         "4UI_EquipIcon_Bow_Fin-竭泽",
+        "4UI_EquipIcon_Bow_Gurabad-烈阳之嗣",
         "5UI_EquipIcon_Bow_Ayus-猎人之径"
+      ],
+      "无垢之海的金杯-UI_ItemIcon_114060": [
+        "4UI_EquipIcon_Claymore_Vorpal-浪影阔剑",
+        "4UI_EquipIcon_Claymore_Champion-「究极霸王超级魔剑」",
+        "4UI_EquipIcon_Claymore_Mechanic-便携动力锯",
+        "4UI_EquipIcon_Pole_Shanty-峡湾长歌",
+        "4UI_EquipIcon_Pole_Vorpal-公义的酬报",
+        "5UI_EquipIcon_Pole_BloodMoon-赤月之形",
+        "5UI_EquipIcon_Pole_Muguet-柔灯挽歌",
+        "5UI_EquipIcon_Catalyst_Wheatley-金流监督"
+      ],
+      "神合秘烟的启示-UI_ItemIcon_114072": [
+        "5UI_EquipIcon_Sword_XochitlsTube-岩峰巡歌",
+        "5UI_EquipIcon_Sword_OuterSword-苍耀",
+        "4UI_EquipIcon_Claymore_Umpakati-硕果钩",
+        "4UI_EquipIcon_Catalyst_ConchSprayer-苍纹角杯",
+        "4UI_EquipIcon_Bow_Umpakati-缀花之翎",
+        "4UI_EquipIcon_Bow_Isikhulu-碎链",
+        "4UI_EquipIcon_Bow_ElegguaBow-虹蛇的雨弦",
+        "5UI_EquipIcon_Bow_Qoyllorsnova-星鹫赤羽"
+      ],
+      "终北遗嗣的煌熠-UI_ItemIcon_114084": [
+        "4UI_EquipIcon_Sword_Miekka-织月者的曙色",
+        "4UI_EquipIcon_Claymore_Ilmarinen-万能钥匙",
+        "5UI_EquipIcon_Claymore_CrystallineSword-超越之匙",
+        "4UI_EquipIcon_Catalyst_SeeliesLute-天光的纺琴",
+        "5UI_EquipIcon_Catalyst_Brisingamen-帷间夜曲"
+      ],
+      "凛雪帝皇的辞决-UI_ItemIcon_114096": [
+        "4UI_EquipIcon_Pole_GlintstonePolearm-戍望谣歌",
+        "4UI_EquipIcon_Catalyst_FrostScepter-凝雪沉心",
+        "5UI_EquipIcon_Catalyst_Chernaya-秘星典谕",
+        "4UI_EquipIcon_Bow_Windtalker-柔风游弦",
+        "5UI_EquipIcon_Bow_Ullr-银昼"
       ]
     },
     "周四": {
@@ -377,11 +664,14 @@
         "4UI_EquipIcon_Sword_Theocrat-宗室长剑",
         "4UI_EquipIcon_Sword_Outlaw-暗巷闪光",
         "4UI_EquipIcon_Sword_Opus-辰砂之纺锤",
+        "4UI_EquipIcon_Sword_Boreas-狼牙",
         "5UI_EquipIcon_Sword_Falcon-风鹰剑",
+        "5UI_EquipIcon_Sword_Motsognir-黑蚀",
         "3UI_EquipIcon_Claymore_Glaive-铁影阔剑",
         "4UI_EquipIcon_Claymore_Troupe-钟剑",
         "4UI_EquipIcon_Claymore_Dragonfell-雪葬的星银",
         "5UI_EquipIcon_Claymore_Widsith-松籁响起之时",
+        "5UI_EquipIcon_Pole_Carbine-灾悔",
         "3UI_EquipIcon_Catalyst_Intro-魔导绪论",
         "4UI_EquipIcon_Catalyst_Zephyrus-西风秘典",
         "4UI_EquipIcon_Catalyst_Theocrat-宗室秘法录",
@@ -391,6 +681,7 @@
         "4UI_EquipIcon_Bow_Nachtblind-幽夜华尔兹"
       ],
       "孤云寒林的神体-UI_ItemIcon_114016": [
+        "3UI_EquipIcon_Sword_Darker-暗铁剑",
         "4UI_EquipIcon_Sword_Rockkiller-匣里龙吟",
         "4UI_EquipIcon_Sword_Blackrock-黑岩长剑",
         "5UI_EquipIcon_Sword_Kunwu-斫峰之刃",
@@ -402,6 +693,7 @@
         "3UI_EquipIcon_Catalyst_Jade-翡玉法球",
         "4UI_EquipIcon_Catalyst_Resurrection-匣里日月",
         "4UI_EquipIcon_Catalyst_Blackrock-黑岩绯玉",
+        "4UI_EquipIcon_Catalyst_Yue-遗祀玉珑",
         "5UI_EquipIcon_Catalyst_Morax-碧落之珑",
         "3UI_EquipIcon_Bow_Sling-弹弓",
         "4UI_EquipIcon_Bow_Recluse-弓藏",
@@ -411,6 +703,7 @@
       "远海夷地的金枝-UI_ItemIcon_114028": [
         "4UI_EquipIcon_Sword_Bakufu-天目影打刀",
         "5UI_EquipIcon_Sword_Narukami-雾切之回光",
+        "5UI_EquipIcon_Sword_Needle-有乐御簾切",
         "4UI_EquipIcon_Claymore_Maria-恶王丸",
         "4UI_EquipIcon_Catalyst_Bakufu-白辰之环",
         "4UI_EquipIcon_Catalyst_Jyanome-证誓之明瞳",
@@ -422,7 +715,46 @@
         "5UI_EquipIcon_Sword_Deshret-圣显之钥",
         "5UI_EquipIcon_Sword_Ayus-裁叶萃光",
         "4UI_EquipIcon_Claymore_Arakalari-森林王器",
+        "4UI_EquipIcon_Pole_Caduceus-沙中伟贤的对答",
+        "4UI_EquipIcon_Catalyst_SandMemoria-群王局戏",
         "4UI_EquipIcon_Bow_Ibis-鹮穿之喙"
+      ],
+      "悠古弦音的回响-UI_ItemIcon_114052": [
+        "4UI_EquipIcon_Sword_Machination-灰河渡手",
+        "4UI_EquipIcon_Sword_Purewill-水仙十字之剑",
+        "5UI_EquipIcon_Sword_Estoc-赦罪",
+        "5UI_EquipIcon_Claymore_GoldenVerdict-裁断",
+        "4UI_EquipIcon_Pole_Mechanic-勘探钻机",
+        "4UI_EquipIcon_Bow_Vorpal-静谧之曲",
+        "4UI_EquipIcon_Bow_Mechanic-测距规",
+        "4UI_EquipIcon_Bow_Stinger-冷寂迸音",
+        "5UI_EquipIcon_Bow_Pledge-最初的大魔术"
+      ],
+      "贡祭炽心的荣膺-UI_ItemIcon_114064": [
+        "4UI_EquipIcon_Sword_Umpakati-弥坚骨",
+        "4UI_EquipIcon_Sword_Isikhulu-息燧之笛",
+        "4UI_EquipIcon_Sword_SerpentTooth-熔猎异端之刃",
+        "4UI_EquipIcon_Claymore_Isikhulu-撼地者",
+        "4UI_EquipIcon_Claymore_NatlanEventVennessa-炎烈狮牙",
+        "5UI_EquipIcon_Claymore_RadianceSword-焚曜千阳",
+        "5UI_EquipIcon_Pole_Perdix-支离轮光",
+        "4UI_EquipIcon_Catalyst_Umpakati-乘浪的回旋",
+        "5UI_EquipIcon_Catalyst_MechaPufferfish-冲浪时光"
+      ],
+      "奇巧秘器的真愿-UI_ItemIcon_114076": [
+        "4UI_EquipIcon_Sword_Ilmarinen-谧音吹哨",
+        "4UI_EquipIcon_Catalyst_Ilmarinen-乌髓孑灯",
+        "4UI_EquipIcon_Catalyst_Ziedas-霜辰",
+        "5UI_EquipIcon_Catalyst_MenulisRing-纺夜天镜",
+        "5UI_EquipIcon_Catalyst_FairyGarden-尘光七谕"
+      ],
+      "苍星军势的征服-UI_ItemIcon_114088": [
+        "4UI_EquipIcon_Sword_GlintstoneSword-引火之源",
+        "5UI_EquipIcon_Sword_Samosvist-蝶变",
+        "4UI_EquipIcon_Claymore_GlintstoneClaymore-救赎之斩",
+        "5UI_EquipIcon_Claymore_Anchor-春潮",
+        "4UI_EquipIcon_Catalyst_GlintstoneCatalyst-寸心余响",
+        "4UI_EquipIcon_Bow_GlintstoneBow-霜雪誓约"
       ]
     },
     "周五": {
@@ -435,6 +767,7 @@
         "3UI_EquipIcon_Claymore_Siegfry-沐浴龙血的剑",
         "4UI_EquipIcon_Claymore_Fossil-祭礼大剑",
         "5UI_EquipIcon_Claymore_Dvalin-天空之傲",
+        "5UI_EquipIcon_Claymore_EnsisAquilonis-狼的武功歌",
         "4UI_EquipIcon_Pole_Gladiator-决斗之枪",
         "4UI_EquipIcon_Pole_Everfrost-龙脊长枪",
         "4UI_EquipIcon_Pole_Windvane-风信之锋",
@@ -442,6 +775,7 @@
         "4UI_EquipIcon_Catalyst_Troupe-流浪乐章",
         "4UI_EquipIcon_Catalyst_Outlaw-暗巷的酒与诗",
         "4UI_EquipIcon_Catalyst_Ludiharpastum-嘟嘟可故事集",
+        "4UI_EquipIcon_Catalyst_DandelionPoem-无垠蔚蓝之歌",
         "5UI_EquipIcon_Catalyst_Dvalin-天空之卷",
         "3UI_EquipIcon_Bow_Arjuna-神射手之誓",
         "4UI_EquipIcon_Bow_Fossil-祭礼弓",
@@ -464,6 +798,7 @@
         "3UI_EquipIcon_Catalyst_Phoney-甲级宝珏",
         "4UI_EquipIcon_Catalyst_Proto-试作金珀",
         "4UI_EquipIcon_Catalyst_Truelens-昭心",
+        "5UI_EquipIcon_Catalyst_MountainGale-鹤鸣余音",
         "3UI_EquipIcon_Bow_Msg-信使",
         "4UI_EquipIcon_Bow_Proto-试作澹月"
       ],
@@ -472,17 +807,53 @@
         "5UI_EquipIcon_Sword_Amenoma-波乱月白经津",
         "4UI_EquipIcon_Claymore_Bakufu-桂木斩长正",
         "5UI_EquipIcon_Claymore_Itadorimaru-赤角石溃杵",
+        "5UI_EquipIcon_Catalyst_SakuraFan-寝正月初晴",
         "4UI_EquipIcon_Bow_Bakufu-破魔之弓",
         "4UI_EquipIcon_Bow_Predator-掠食者",
         "4UI_EquipIcon_Bow_Maria-曚云之月",
         "5UI_EquipIcon_Bow_Narukami-飞雷之弦振"
       ],
       "绿洲花园的真谛-UI_ItemIcon_114044": [
+        "4UI_EquipIcon_Claymore_BeastTamer-聊聊棒",
         "4UI_EquipIcon_Pole_Arakalari-贯月矢",
         "5UI_EquipIcon_Pole_Deshret-赤沙之杖",
         "4UI_EquipIcon_Catalyst_Pleroma-流浪的晚星",
         "4UI_EquipIcon_Catalyst_Arakalari-盈满之实",
-        "5UI_EquipIcon_Catalyst_Ayus-千夜浮梦"
+        "5UI_EquipIcon_Catalyst_Ayus-千夜浮梦",
+        "5UI_EquipIcon_Catalyst_Sistrum-真语秘匣"
+      ],
+      "纯圣露滴的真粹-UI_ItemIcon_114056": [
+        "4UI_EquipIcon_Sword_Vorpal-海渊终曲",
+        "4UI_EquipIcon_Sword_Mechanic-船坞长剑",
+        "5UI_EquipIcon_Sword_Regalis-静水流涌之辉",
+        "4UI_EquipIcon_Claymore_EscapeWheel-金律铸影",
+        "5UI_EquipIcon_Pole_Trident-香韵奏者",
+        "4UI_EquipIcon_Catalyst_Vorpal-纯水流华",
+        "5UI_EquipIcon_Catalyst_Iudex-万世流涌大典",
+        "5UI_EquipIcon_Bow_Arcdange-白雨心弦"
+      ],
+      "谵妄圣主的神面-UI_ItemIcon_114068": [
+        "4UI_EquipIcon_Sword_SacrificialNgombe-厄水之祸",
+        "4UI_EquipIcon_Claymore_Polilith-拾慧铸熔",
+        "5UI_EquipIcon_Claymore_EmeraldSword-山王长牙",
+        "4UI_EquipIcon_Pole_Umpakati-镇山之钉",
+        "4UI_EquipIcon_Pole_Isikhulu-虹的行迹",
+        "4UI_EquipIcon_Catalyst_Isikhulu-木棉之环",
+        "5UI_EquipIcon_Catalyst_Figurines-祭星者之望",
+        "5UI_EquipIcon_Catalyst_VaresaTransformer-溢彩心念"
+      ],
+      "长夜燧火的烈辉-UI_ItemIcon_114080": [
+        "4UI_EquipIcon_Pole_Ilmarinen-掘金之锹",
+        "4UI_EquipIcon_Pole_Krivule-圣祭者的辉杖",
+        "5UI_EquipIcon_Pole_TummaLyhty-血染荒城",
+        "4UI_EquipIcon_Bow_Ilmarinen-罗网勾针",
+        "5UI_EquipIcon_Bow_Alkonost-霜结的誓金枝"
+      ],
+      "藏窖灵浆的恣意-UI_ItemIcon_114092": [
+        "4UI_EquipIcon_Sword_SpikedStake-新枝",
+        "5UI_EquipIcon_Sword_Swanlake-白湖冬羽",
+        "4UI_EquipIcon_Pole_FaesCrystalle-寒息",
+        "5UI_EquipIcon_Catalyst_Bludnye-漩流颂歌"
       ]
     },
     "周六": {
@@ -507,11 +878,14 @@
         "4UI_EquipIcon_Bow_Theocrat-宗室长弓",
         "4UI_EquipIcon_Bow_Outlaw-暗巷猎手",
         "4UI_EquipIcon_Bow_Fleurfair-风花之颂",
-        "5UI_EquipIcon_Bow_Amos-阿莫斯之弓"
+        "5UI_EquipIcon_Bow_Amos-阿莫斯之弓",
+        "5UI_EquipIcon_Bow_Arianna-黎明破晓之史"
       ],
       "漆黑陨铁的一块-UI_ItemIcon_114024": [
         "3UI_EquipIcon_Sword_Mitsurugi-飞天御剑",
         "4UI_EquipIcon_Sword_Exotic-铁蜂刺",
+        "4UI_EquipIcon_Sword_Fajian-银釭",
+        "5UI_EquipIcon_Sword_SilverwareSaw-朏魄含光",
         "3UI_EquipIcon_Claymore_Mitsurugi-飞天大御剑",
         "4UI_EquipIcon_Claymore_Proto-试作古华",
         "4UI_EquipIcon_Claymore_Kione-螭骨剑",
@@ -524,13 +898,16 @@
         "4UI_EquipIcon_Catalyst_Exotic-万国诸海图谱",
         "5UI_EquipIcon_Catalyst_Kunwu-尘世之锁",
         "4UI_EquipIcon_Bow_Exotic-钢轮弓",
-        "4UI_EquipIcon_Bow_Fallensun-落霞"
+        "4UI_EquipIcon_Bow_Fallensun-落霞",
+        "4UI_EquipIcon_Bow_Ultimatum-筑云",
+        "4UI_EquipIcon_Bow_ShatteredMirror-悬黎千钧"
       ],
       "今昔剧画之鬼人-UI_ItemIcon_114036": [
         "4UI_EquipIcon_Sword_Youtou-笼钓瓶一心",
         "4UI_EquipIcon_Pole_Bakufu-喜多院十文字",
         "4UI_EquipIcon_Pole_Mori-「渔获」",
         "4UI_EquipIcon_Pole_Maria-断浪长鳍",
+        "4UI_EquipIcon_Pole_Aoandon-且住亭御咄",
         "5UI_EquipIcon_Pole_Narukami-薙草之稻光",
         "5UI_EquipIcon_Catalyst_Narukami-神乐之真意",
         "5UI_EquipIcon_Bow_Worldbane-冬极白星"
@@ -541,7 +918,42 @@
         "5UI_EquipIcon_Catalyst_Alaya-图莱杜拉的回忆",
         "4UI_EquipIcon_Bow_Arakalari-王下近侍",
         "4UI_EquipIcon_Bow_Fin-竭泽",
+        "4UI_EquipIcon_Bow_Gurabad-烈阳之嗣",
         "5UI_EquipIcon_Bow_Ayus-猎人之径"
+      ],
+      "无垢之海的金杯-UI_ItemIcon_114060": [
+        "4UI_EquipIcon_Claymore_Vorpal-浪影阔剑",
+        "4UI_EquipIcon_Claymore_Champion-「究极霸王超级魔剑」",
+        "4UI_EquipIcon_Claymore_Mechanic-便携动力锯",
+        "4UI_EquipIcon_Pole_Shanty-峡湾长歌",
+        "4UI_EquipIcon_Pole_Vorpal-公义的酬报",
+        "5UI_EquipIcon_Pole_BloodMoon-赤月之形",
+        "5UI_EquipIcon_Pole_Muguet-柔灯挽歌",
+        "5UI_EquipIcon_Catalyst_Wheatley-金流监督"
+      ],
+      "神合秘烟的启示-UI_ItemIcon_114072": [
+        "5UI_EquipIcon_Sword_XochitlsTube-岩峰巡歌",
+        "5UI_EquipIcon_Sword_OuterSword-苍耀",
+        "4UI_EquipIcon_Claymore_Umpakati-硕果钩",
+        "4UI_EquipIcon_Catalyst_ConchSprayer-苍纹角杯",
+        "4UI_EquipIcon_Bow_Umpakati-缀花之翎",
+        "4UI_EquipIcon_Bow_Isikhulu-碎链",
+        "4UI_EquipIcon_Bow_ElegguaBow-虹蛇的雨弦",
+        "5UI_EquipIcon_Bow_Qoyllorsnova-星鹫赤羽"
+      ],
+      "终北遗嗣的煌熠-UI_ItemIcon_114084": [
+        "4UI_EquipIcon_Sword_Miekka-织月者的曙色",
+        "4UI_EquipIcon_Claymore_Ilmarinen-万能钥匙",
+        "5UI_EquipIcon_Claymore_CrystallineSword-超越之匙",
+        "4UI_EquipIcon_Catalyst_SeeliesLute-天光的纺琴",
+        "5UI_EquipIcon_Catalyst_Brisingamen-帷间夜曲"
+      ],
+      "凛雪帝皇的辞决-UI_ItemIcon_114096": [
+        "4UI_EquipIcon_Pole_GlintstonePolearm-戍望谣歌",
+        "4UI_EquipIcon_Catalyst_FrostScepter-凝雪沉心",
+        "5UI_EquipIcon_Catalyst_Chernaya-秘星典谕",
+        "4UI_EquipIcon_Bow_Windtalker-柔风游弦",
+        "5UI_EquipIcon_Bow_Ullr-银昼"
       ]
     }
   }

@@ -1,0 +1,180 @@
+{
+  "id": 26310101,
+  "name": "嵌合鍪甲兽",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Chimera_BeetleLion",
+  "route": "Chimeric Armored Beast",
+  "title": "残体合成造兽",
+  "specialName": "嵌合鍪甲兽",
+  "description": "冻土之上一度盛行的生物炼金的产物，异种合成魔兽。\\n四足的猛兽如若拥有如鬼兜虫般的甲壳和撞角，说不定能够成为冲破敌对军势的奇兵。\\n按理说这种追求单一功能的合成魔兽很少能够真的在自然界生存，大多数在失去了其运用的场所后就将因为违背自然的规律而消亡死去，但显然鍪甲兽并不在此列。\\n如今，至冬的冻土上，倒是经常能看到鍪甲兽成群结队狩猎的身影。",
+  "entries": {
+    "26310101": {
+      "id": 26310101,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.2,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112149": {
+          "name": "嵌合种",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112149",
+          "count": "1.26"
+        },
+        "112150": {
+          "name": "并生嵌合胞",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112150",
+          "count": "0.336"
+        },
+        "112151": {
+          "name": "源生嵌合体",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112151",
+          "count": "0.084"
+        }
+      }
+    },
+    "26310102": {
+      "id": 26310102,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护3.5",
+          "description": "TPS-通用词缀-受击保护3.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv1"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.4幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.4幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_4"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 7.315024,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 58.575787,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.2,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "310801": {
+      "images": [
+        "UI_Tutorial_250"
+      ],
+      "description": "在至冬，许多敌人会被星烁反应影响，甚至无法顺利释放部分技能。\\n利用星烁反应，让战斗向着更有利的方向发展吧！"
+    }
+  }
+}

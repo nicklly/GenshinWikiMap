@@ -1,0 +1,220 @@
+{
+  "id": 26310201,
+  "name": "嵌合梭地兽",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Chimera_OwlPangolin",
+  "route": "Chimeric Burrowbeast",
+  "title": "残体合成造兽",
+  "specialName": "嵌合梭地兽",
+  "description": "冻土之上一度盛行的生物炼金的产物，异种合成魔兽。\\n穿梭于土地与冰雪中的魔物如果拥有了在阴影中看清一切的视觉，是否能够成为更为强大的捕猎者呢？\\n实验的结果居然超乎寻常的成功，这种梭地兽会在夜晚穿梭于地表之下，在黑暗中挖掘陷阱或是躲在暗处狩猎。\\n据《先驱报》的报道所述，曾有在彩冰镇生活的工人看到过几乎有两人高的巨大梭地兽…不过应该是无稽之谈吧。",
+  "entries": {
+    "26310201": {
+      "id": 26310201,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.2,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112149": {
+          "name": "嵌合种",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112149",
+          "count": "1.26"
+        },
+        "112150": {
+          "name": "并生嵌合胞",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112150",
+          "count": "0.336"
+        },
+        "112151": {
+          "name": "源生嵌合体",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112151",
+          "count": "0.084"
+        }
+      }
+    },
+    "26310202": {
+      "id": 26310202,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.2 圣土化怪物死亡效果替换",
+          "description": "圣土化怪物死亡效果替换总控",
+          "abilityName": [
+            "MonsterAffix_SLT_DiePatternSwitch"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.2,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "26310203": {
+      "id": 26310203,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.2,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "310801": {
+      "images": [
+        "UI_Tutorial_250"
+      ],
+      "description": "在至冬，许多敌人会被星烁反应影响，甚至无法顺利释放部分技能。\\n利用星烁反应，让战斗向着更有利的方向发展吧！"
+    }
+  }
+}

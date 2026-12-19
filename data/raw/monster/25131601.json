@@ -1,0 +1,1106 @@
+{
+  "id": 25131601,
+  "name": "兽怪瞄击者",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Vukodlak_Thin_Pistol",
+  "route": "Volkodlak Sharpshooter",
+  "title": "兽怪暴徒",
+  "specialName": "瞄击者",
+  "description": "在至冬的诸多兽怪之中，相对小巧和敏捷的那类。\\n拥有比人类更敏锐的感官，不管是对于风速的感受，还是在特定环境下的视力都成为了他们独有的优势，能让他们在进行远距离的弓弩或火炮射击时命中率要远远高于常人。",
+  "entries": {
+    "25131601": {
+      "id": 25131601,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击弩",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_CrossbowType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-冰",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_IceType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 16.3008,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 22.608,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004176,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "0.525"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.14"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.035"
+        },
+        "112152": {
+          "name": "沉积残片",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112152",
+          "count": "1.97"
+        },
+        "112153": {
+          "name": "沉积结块",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112153",
+          "count": "0.525"
+        },
+        "112154": {
+          "name": "沉积增生物",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112154",
+          "count": "0.131"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    },
+    "25131602": {
+      "id": 25131602,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击弩",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_CrossbowType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-风",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_WindType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 16.3008,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 22.608,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004176,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "0.525"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.14"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.035"
+        },
+        "112152": {
+          "name": "沉积残片",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112152",
+          "count": "1.97"
+        },
+        "112153": {
+          "name": "沉积结块",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112153",
+          "count": "0.525"
+        },
+        "112154": {
+          "name": "沉积增生物",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112154",
+          "count": "0.131"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    },
+    "25131603": {
+      "id": 25131603,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击弩",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_CrossbowType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-草",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GrassType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 16.3008,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 22.608,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004176,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "0.525"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.14"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.035"
+        },
+        "112152": {
+          "name": "沉积残片",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112152",
+          "count": "1.97"
+        },
+        "112153": {
+          "name": "沉积结块",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112153",
+          "count": "0.525"
+        },
+        "112154": {
+          "name": "沉积增生物",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112154",
+          "count": "0.131"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    },
+    "25131701": {
+      "id": 25131701,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击火铳",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GunType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-冰",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_IceType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004177,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "0.525"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.14"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.035"
+        },
+        "112152": {
+          "name": "沉积残片",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112152",
+          "count": "1.97"
+        },
+        "112153": {
+          "name": "沉积结块",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112153",
+          "count": "0.525"
+        },
+        "112154": {
+          "name": "沉积增生物",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112154",
+          "count": "0.131"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    },
+    "25131702": {
+      "id": 25131702,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击火铳",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GunType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-风",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_WindType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004177,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "0.525"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.14"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.035"
+        },
+        "112152": {
+          "name": "沉积残片",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112152",
+          "count": "1.97"
+        },
+        "112153": {
+          "name": "沉积结块",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112153",
+          "count": "0.525"
+        },
+        "112154": {
+          "name": "沉积增生物",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112154",
+          "count": "0.131"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    },
+    "25131703": {
+      "id": 25131703,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击火铳",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GunType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-草",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GrassType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精教学触发标记",
+          "description": "妖精教学触发标记",
+          "abilityName": [
+            "MonsterAffix_StarModeTriggerTutorial"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 30.144,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004177,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112146": {
+          "name": "幻造萤屑",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112146",
+          "count": "0.525"
+        },
+        "112147": {
+          "name": "幻造裂晶",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112147",
+          "count": "0.14"
+        },
+        "112148": {
+          "name": "幻造晶鳞石",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112148",
+          "count": "0.035"
+        },
+        "112152": {
+          "name": "沉积残片",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112152",
+          "count": "1.97"
+        },
+        "112153": {
+          "name": "沉积结块",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112153",
+          "count": "0.525"
+        },
+        "112154": {
+          "name": "沉积增生物",
+          "rank": 4,
+          "icon": "UI_ItemIcon_112154",
+          "count": "0.131"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400042": {
+          "name": "流放者",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400043": {
+          "name": "流放者",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10009_4"
+        },
+        "400062": {
+          "name": "游医",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10013_4"
+        }
+      }
+    },
+    "25131704": {
+      "id": 25131704,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击火铳",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GunType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-冰",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_IceType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护3.5",
+          "description": "TPS-通用词缀-受击保护3.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv1"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.4幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.4幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_4"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 5.486268,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 54.069954,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004177,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "25131705": {
+      "id": 25131705,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "兽灵-射击火铳",
+          "description": "用于对攻击Type和特效配置进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_GunType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "兽灵-元素词缀-风",
+          "description": "用于对元素技能进行区分",
+          "abilityName": [
+            "Monster_Volkodlak_WindType"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护3.5",
+          "description": "TPS-通用词缀-受击保护3.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv1"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.4幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.4幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_4"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 5.486268,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 54.069954,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004177,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "310801": {
+      "images": [
+        "UI_Tutorial_250"
+      ],
+      "description": "在至冬，许多敌人会被星烁反应影响，甚至无法顺利释放部分技能。\\n利用星烁反应，让战斗向着更有利的方向发展吧！"
+    }
+  }
+}

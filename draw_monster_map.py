@@ -138,7 +138,10 @@ def draw_monster_map(monster: Monster):
                         chara_id = get_id_by_name(chara)
                         character = avatar_list[chara_id]['icon']
 
-                        chara_icon = PMImage(RESOURCES / 'avatar' / f'{character}.png')
+                        chara_icon_path = RESOURCES / 'avatar' / f'{character}.png'
+                        if not chara_icon_path.exists():
+                            download_from_ambr(chara_icon_path)
+                        chara_icon = PMImage(chara_icon_path)
                         chara_icon.resize((116, 116))
                         chara_icon.to_circle('circle')
                         img.paste(chara_icon, (262 + j * 148, 1176 + i * 181))

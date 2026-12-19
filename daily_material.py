@@ -58,8 +58,9 @@ def get_daily_material():
                 if domain_data[domain_key]["name"].startswith("精通秘境")
                 else "weapon"
             )
+            # 奖励列表按高到低或低到高的顺序都可能变化，取最高阶材料作为该秘境的代表
             material = material_data["items"][
-                str(domain_data[domain_key]["reward"][-1])
+                str(max(domain_data[domain_key]["reward"]))
             ]
             used = []
             used = [
@@ -67,14 +68,15 @@ def get_daily_material():
                 for id in upgrade_data[item_type]
                 if str(material["id"]) in upgrade_data[item_type][id]["items"]
                 and "Player" not in upgrade_data[item_type][id]["icon"]
+                and "Mannequin" not in upgrade_data[item_type][id]["icon"]
                 and not upgrade_data[item_type][id].get("beta", False)
             ]
 
             daily_info["天赋" if item_type == "avatar" else "武器"][week_cn[week]][
                 f'{material["name"]}-{material["icon"]}'
             ] = [f'{u["rank"]}{u["icon"]}-{name}' for u, name in used]
+    save_json(daily_info, DATA / "daily_materials.json")
     return daily_info
-    # save_json(daily_info, DATA  / "daily_materials.json")
 
 
 async def draw_material(daily_info: dict, week: str = '周一'):

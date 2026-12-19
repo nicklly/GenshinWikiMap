@@ -1,0 +1,252 @@
+{
+  "id": 23080101,
+  "name": "巡陆艇·近战攻坚型",
+  "type": "愚人众",
+  "icon": "UI_MonsterIcon_Fatuimecha_CoreA_MoveB_AttackA_Fire",
+  "route": "Close Combat Storm Landcruiser",
+  "title": "巡陆艇",
+  "specialName": "近战攻坚型",
+  "description": "将海军理念应用在地面战之上的自律机关，正所谓「巡弋于陆地的武装舰艇」。\\n装有履带式行走机构的巡陆艇通常被用于攻坚作战，得益于优秀的底盘承载与越野能力，它们可以搭载更为厚重的装甲和武装，轻松通过泥泞与融雪的恶劣地形。平举旋刃的近战巡陆艇展开队形抵近目标防线时，大部分敌军都会将火力聚焦在它们身上，如此一来，其他单位便拥有了发挥火力的良好条件…",
+  "entries": {
+    "23080102": {
+      "id": 23080102,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-磁动力",
+          "description": "铁皮机器-磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Kuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-S-蓝",
+          "description": "铁皮机器-S-蓝",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_South"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 32.6016,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 22.608,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112122": {
+          "name": "毁损机轴",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112122",
+          "count": "1.68"
+        },
+        "112123": {
+          "name": "加固机轴",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112123",
+          "count": "0.448"
+        },
+        "112124": {
+          "name": "精制机轴",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112124",
+          "count": "0.112"
+        }
+      }
+    },
+    "23080103": {
+      "id": 23080103,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 32.6016,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 22.608,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23080104": {
+      "id": 23080104,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 32.6016,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 22.608,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": null
+}

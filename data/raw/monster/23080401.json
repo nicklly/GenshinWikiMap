@@ -1,0 +1,545 @@
+{
+  "id": 23080401,
+  "name": "巡陆艇·强侦斥候型",
+  "type": "愚人众",
+  "icon": "UI_MonsterIcon_Fatuimecha_CoreB_MoveA_AttackB_Ice",
+  "route": "Force Recon Scout Landcruiser",
+  "title": "巡陆艇",
+  "specialName": "强侦斥候型",
+  "description": "将海军理念应用在地面战之上的自律机关，正所谓「巡弋于陆地的武装舰艇」。\\n装有双足型行走机构的巡陆艇通常被作为「斥候」运用，它们能够快速翻越崎岖地形，抵达关键阵位，为部队占据主动权。搭载强侦型武装后，这型巡陆艇不仅能担任主力部队前方的眼哨，还拥有了抓住战机，主动打击敌军薄弱部分的能力，扮演着类似部分骑兵的角色…",
+  "entries": {
+    "23070300": {
+      "id": 23070300,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护4.5",
+          "description": "TPS-通用词缀-受击保护4.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 21.945072,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 45.058296,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23070301": {
+      "id": 23070301,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护4.5",
+          "description": "TPS-通用词缀-受击保护4.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-影域特效1",
+          "description": "TPS-通用词缀-影域特效1",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 21.945072,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 45.058296,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23080401": {
+      "id": 23080401,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-磁动力",
+          "description": "铁皮机器-磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Kuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-N-红",
+          "description": "铁皮机器-N-红",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_North"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 27.632,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112122": {
+          "name": "毁损机轴",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112122",
+          "count": "1.68"
+        },
+        "112123": {
+          "name": "加固机轴",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112123",
+          "count": "0.448"
+        },
+        "112124": {
+          "name": "精制机轴",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112124",
+          "count": "0.112"
+        }
+      }
+    },
+    "23080402": {
+      "id": 23080402,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-磁动力",
+          "description": "铁皮机器-磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Kuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-S-蓝",
+          "description": "铁皮机器-S-蓝",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_South"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 27.632,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112122": {
+          "name": "毁损机轴",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112122",
+          "count": "1.68"
+        },
+        "112123": {
+          "name": "加固机轴",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112123",
+          "count": "0.448"
+        },
+        "112124": {
+          "name": "精制机轴",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112124",
+          "count": "0.112"
+        }
+      }
+    },
+    "23080403": {
+      "id": 23080403,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 27.632,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23080404": {
+      "id": 23080404,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 60
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 27.168,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 27.632,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": null
+}

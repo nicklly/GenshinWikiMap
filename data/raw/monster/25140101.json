@@ -1,0 +1,179 @@
+{
+  "id": 25140101,
+  "name": "不灭衍生造物",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Zharptitsa_02",
+  "route": "Immortal Construct",
+  "title": "不灭衍生造物",
+  "specialName": "永恒焰羽的残次身躯",
+  "description": "名为卡谢伊的炼金术士在制造名为火鸟的个体时的副产物。\\n这或许是这位阴沉炼金术士的习惯，一旦同一批的某个实验体成功，其他的均会被废弃或是被随意处置。\\n而这具本该融合某种力量成就完成体的衍生造物，如今也只能作为残缺而无智的野兽于山峡之中无尽地徘徊。",
+  "entries": {
+    "25140101": {
+      "id": 25140101,
+      "type": "MONSTER_BOSS",
+      "affix": [
+        {
+          "name": "妖精-受三降影响特效",
+          "description": "通用的特效表现",
+          "abilityName": [
+            "Monster_Fae_StarModeHandler"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010030,
+          "hpPercent": 75
+        },
+        {
+          "id": 22010030,
+          "hpPercent": 50
+        },
+        {
+          "id": 22010030,
+          "hpPercent": 25
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 421.104,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 100.48,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.5,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "102": {
+          "name": "冒险阅历",
+          "rank": 3,
+          "icon": "UI_ItemIcon_102",
+          "count": "200"
+        },
+        "105": {
+          "name": "好感经验",
+          "rank": 3,
+          "icon": "UI_ItemIcon_105"
+        },
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "104111": {
+          "name": "燃愿玛瑙碎屑",
+          "rank": 2,
+          "icon": "UI_ItemIcon_104111"
+        },
+        "104112": {
+          "name": "燃愿玛瑙断片",
+          "rank": 3,
+          "icon": "UI_ItemIcon_104112"
+        },
+        "104113": {
+          "name": "燃愿玛瑙块",
+          "rank": 4,
+          "icon": "UI_ItemIcon_104113"
+        },
+        "104114": {
+          "name": "燃愿玛瑙",
+          "rank": 5,
+          "icon": "UI_ItemIcon_104114"
+        },
+        "113090": {
+          "name": "焰中不灭花枝",
+          "rank": 4,
+          "icon": "UI_ItemIcon_113090",
+          "count": "2.556"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400047": {
+          "name": "冒险家",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10010_4"
+        },
+        "400088": {
+          "name": "角斗士的终幕礼",
+          "rank": 4,
+          "icon": "UI_RelicIcon_15001_4"
+        },
+        "400089": {
+          "name": "角斗士的终幕礼",
+          "rank": 5,
+          "icon": "UI_RelicIcon_15001_4"
+        },
+        "400098": {
+          "name": "流浪大地的乐团",
+          "rank": 4,
+          "icon": "UI_RelicIcon_15003_4"
+        },
+        "400099": {
+          "name": "流浪大地的乐团",
+          "rank": 5,
+          "icon": "UI_RelicIcon_15003_4"
+        },
+        "400127": {
+          "name": "祭火之人",
+          "rank": 3,
+          "icon": "UI_RelicIcon_15009_3"
+        },
+        "400128": {
+          "name": "祭火之人",
+          "rank": 4,
+          "icon": "UI_RelicIcon_15009_3"
+        }
+      }
+    }
+  },
+  "tips": {
+    "311001": {
+      "images": [
+        "UI_Tutorial_252"
+      ],
+      "description": "生物炼金科技造就的近乎永恒的生命。不灭衍生造物会燃烧自己的生命进入「命耀之姿」状态，该状态下获得多层复生护盾，此时若其造成伤害，将回复自身生命值。\\n当复生护盾低于一定层数或「命耀之姿」持续一定时长后，会尝试释放「茹焰的灼华」，只有<color=#FFE14BFF>击破所有复生护盾<\/color>能令其停止。\\n若受到星烁反应影响，其尝试复生的一切举动都将是徒劳无功…"
+    }
+  }
+}

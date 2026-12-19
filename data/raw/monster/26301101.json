@@ -1,0 +1,241 @@
+{
+  "id": 26301101,
+  "name": "蕴光月幻蝶",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Magbeast_Pergesa",
+  "route": "Radiant Moonfly",
+  "title": "月下化形的光影",
+  "specialName": "蕴光月幻蝶",
+  "description": "古老的月之力浸润了幻惑的双翅，于月光下翩然起舞的蝶形魔物。\\n按照演化的理论来说，在狂暴而原始的力量被天空的主人驯化之后，此种类型的魔物本应无法维持这样的体型，会变得更为微小和脆弱。然而月光的恩赐令其能以强盛时的姿态漫行于世，向众人展现古老月亮曾照映的旧世界的残余。",
+  "entries": {
+    "26301101": {
+      "id": 26301101,
+      "type": "MONSTER_BOSS",
+      "affix": null,
+      "hpDrops": [
+        {
+          "id": 22010030,
+          "hpPercent": 75
+        },
+        {
+          "id": 22010030,
+          "hpPercent": 50
+        },
+        {
+          "id": 22010030,
+          "hpPercent": 25
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 217.344,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 100.48,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.7,
+        "grassSubHurt": 0.7,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "102": {
+          "name": "冒险阅历",
+          "rank": 3,
+          "icon": "UI_ItemIcon_102",
+          "count": "200"
+        },
+        "105": {
+          "name": "好感经验",
+          "rank": 3,
+          "icon": "UI_ItemIcon_105"
+        },
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "104111": {
+          "name": "燃愿玛瑙碎屑",
+          "rank": 2,
+          "icon": "UI_ItemIcon_104111"
+        },
+        "104112": {
+          "name": "燃愿玛瑙断片",
+          "rank": 3,
+          "icon": "UI_ItemIcon_104112"
+        },
+        "104113": {
+          "name": "燃愿玛瑙块",
+          "rank": 4,
+          "icon": "UI_ItemIcon_104113"
+        },
+        "104114": {
+          "name": "燃愿玛瑙",
+          "rank": 5,
+          "icon": "UI_ItemIcon_104114"
+        },
+        "104131": {
+          "name": "生长碧翡碎屑",
+          "rank": 2,
+          "icon": "UI_ItemIcon_104131"
+        },
+        "104132": {
+          "name": "生长碧翡断片",
+          "rank": 3,
+          "icon": "UI_ItemIcon_104132"
+        },
+        "104133": {
+          "name": "生长碧翡块",
+          "rank": 4,
+          "icon": "UI_ItemIcon_104133"
+        },
+        "104134": {
+          "name": "生长碧翡",
+          "rank": 5,
+          "icon": "UI_ItemIcon_104134"
+        },
+        "113078": {
+          "name": "承光的鳞羽",
+          "rank": 4,
+          "icon": "UI_ItemIcon_113078",
+          "count": "2.556"
+        },
+        "400022": {
+          "name": "战狂",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400023": {
+          "name": "战狂",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10005_4"
+        },
+        "400032": {
+          "name": "教官",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400033": {
+          "name": "教官",
+          "rank": 4,
+          "icon": "UI_RelicIcon_10007_4"
+        },
+        "400047": {
+          "name": "冒险家",
+          "rank": 3,
+          "icon": "UI_RelicIcon_10010_4"
+        },
+        "400088": {
+          "name": "角斗士的终幕礼",
+          "rank": 4,
+          "icon": "UI_RelicIcon_15001_4"
+        },
+        "400089": {
+          "name": "角斗士的终幕礼",
+          "rank": 5,
+          "icon": "UI_RelicIcon_15001_4"
+        },
+        "400098": {
+          "name": "流浪大地的乐团",
+          "rank": 4,
+          "icon": "UI_RelicIcon_15003_4"
+        },
+        "400099": {
+          "name": "流浪大地的乐团",
+          "rank": 5,
+          "icon": "UI_RelicIcon_15003_4"
+        }
+      }
+    },
+    "26301102": {
+      "id": 26301102,
+      "type": "MONSTER_BOSS",
+      "affix": [
+        {
+          "name": "6.0磁力蛾子-深境定制",
+          "description": "6.0磁力蛾子-深境定制",
+          "abilityName": [
+            "MonsterAffix_Magbeast_Pergesa_Abyss"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010030,
+          "hpPercent": 75
+        },
+        {
+          "id": 22010030,
+          "hpPercent": 50
+        },
+        {
+          "id": 22010030,
+          "hpPercent": 25
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 217.344,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 100.48,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.7,
+        "grassSubHurt": 0.7,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "309801": {
+      "images": [
+        "UI_Tutorial_239"
+      ],
+      "description": "在蕴光的魔物中也是最为强大的一类，其「蕴光之茧」所造成的影响相较其余蕴光魔物亦更为显著，及时<color=#FFE14BFF>通过治疗令生命值达到上限<\/color>即可自「蕴光之茧」中破茧而出。蕴光的魔物有种种神奇之处，甚至有传言，该种魔物能在特定环境下进行自身元素类型的变化…"
+    }
+  }
+}

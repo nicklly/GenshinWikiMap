@@ -1,0 +1,839 @@
+{
+  "id": 23079201,
+  "name": "愚人众特辖队·冰雹重炮手",
+  "type": "愚人众",
+  "icon": "UI_MonsterIcon_Oprichnik_Male_Fat_CannonShield",
+  "route": "Oprichniki Hailstorm Cannoneer",
+  "title": "特辖队",
+  "specialName": "冰雹重炮手",
+  "description": "隶属于愚人众特辖队的精锐士官，擅长以重炮撕裂敌阵，同时以厚重的大盾保护共同战斗的友伴。\\n苦难将盾染成霜白，凝积的鲜血为它们镀上黑色的边缘。特辖队的士官知晓空洞的言语从来无法挽回那些不可避免的牺牲，唯有冰雹般的轰响，方能将这污秽的旧世界撼动。",
+  "entries": {
+    "23070510": {
+      "id": 23070510,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "【废弃】TPS-通用词缀-影域特效2",
+          "description": "【废弃】TPS-通用词缀-影域特效2",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护4.5",
+          "description": "TPS-通用词缀-受击保护4.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 54.862682,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 90.11659,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23070511": {
+      "id": 23070511,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "【废弃】TPS-通用词缀-影域特效2",
+          "description": "【废弃】TPS-通用词缀-影域特效2",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护4.5",
+          "description": "TPS-通用词缀-受击保护4.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 54.862682,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 90.11659,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23070512": {
+      "id": 23070512,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "【废弃】TPS-通用词缀-影域特效2",
+          "description": "【废弃】TPS-通用词缀-影域特效2",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护4.5",
+          "description": "TPS-通用词缀-受击保护4.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 43.890144,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 90.11659,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23070513": {
+      "id": 23070513,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "【废弃】TPS-通用词缀-影域特效2",
+          "description": "【废弃】TPS-通用词缀-影域特效2",
+          "abilityName": [
+            "MonsterAbility_TPS_Common_Thegrey_Corrupt_01"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击保护4.5",
+          "description": "TPS-通用词缀-受击保护4.5",
+          "abilityName": [
+            "MonsterAbility_Soldier_HitHandler_Protection_Lv2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "description": "TPS-通用词缀-受击叠加限制0.2幅度",
+          "abilityName": [
+            "MonsterAbility_TPSAffix_Normal_Hit_Layer_Additive_0_2"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "TPS-怪通用逻辑标记",
+          "description": "TPS-怪通用逻辑标记GV_Entity_In_TheGrey",
+          "abilityName": [
+            "MonsterAffix_TPS_Register_TheGrey"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 91.437805,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 90.11659,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.5,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23079201": {
+      "id": 23079201,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-N-红",
+          "description": "铁皮机器-N-红",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_North"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010016,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010016,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 65.2032,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 55.264,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112125": {
+          "name": "磨损的执凭",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112125",
+          "count": "1.26"
+        },
+        "112126": {
+          "name": "精致的执凭",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112126",
+          "count": "0.336"
+        },
+        "112127": {
+          "name": "霜镌的执凭",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112127",
+          "count": "0.084"
+        }
+      }
+    },
+    "23079202": {
+      "id": 23079202,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-S-蓝",
+          "description": "铁皮机器-S-蓝",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_South"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010016,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010016,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 65.2032,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 55.264,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112125": {
+          "name": "磨损的执凭",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112125",
+          "count": "1.26"
+        },
+        "112126": {
+          "name": "精致的执凭",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112126",
+          "count": "0.336"
+        },
+        "112127": {
+          "name": "霜镌的执凭",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112127",
+          "count": "0.084"
+        }
+      }
+    },
+    "23079203": {
+      "id": 23079203,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010016,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010016,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 65.2032,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 55.264,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23079204": {
+      "id": 23079204,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-S-蓝",
+          "description": "铁皮机器-S-蓝",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_South"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "5.2怪物自走棋敌方单位标记",
+          "description": "脚底光环、出生特效",
+          "abilityName": [
+            "MonsterChess_Monster_Common_EnemyBottom"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 103.1408,
+          "type": "GROW_CURVE_ACTIVITY_HP_1"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 188.6396,
+          "type": "GROW_CURVE_ACTIVITY_ATTACK_1"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23079205": {
+      "id": 23079205,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-S-蓝",
+          "description": "铁皮机器-S-蓝",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_South"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "7.1斗蛐蛐怪物通用逻辑词缀",
+          "description": "GV标记、霸体、等其他定制逻辑",
+          "abilityName": [
+            "Activity_V7_1_MvM3_MonsterTag"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 196.18391,
+          "type": "GROW_CURVE_ACTIVITY_HP_1"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 229.47224,
+          "type": "GROW_CURVE_ACTIVITY_ATTACK_1"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23079290": {
+      "id": 23079290,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-N-红",
+          "description": "铁皮机器-N-红",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_North"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克3",
+          "description": "铁皮集群-坦克3",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank3"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 54.336,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 50.24,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "309401": {
+      "images": [
+        "UI_Tutorial_233"
+      ],
+      "description": "隶属于愚人众特辖队的士兵，亦是战场上维持战线的精锐力量，驱使着经过改造，由月矩力驱动的强力武器…不过既然他们运用的也是月矩力，说不定<color=#FFE14BFF>找准他们驱动武器准备发起强力攻击的时机<\/color>，也能用月矩力对他们造成影响…"
+    }
+  }
+}

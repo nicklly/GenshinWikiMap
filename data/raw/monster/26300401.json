@@ -1,0 +1,125 @@
+{
+  "id": 26300401,
+  "name": "蕴光凛狼",
+  "type": "异种魔兽",
+  "icon": "UI_MonsterIcon_Magbeast_Steppenwolf",
+  "route": "Radiant Glacial Wolf",
+  "title": "蕴光异兽",
+  "specialName": "凛狼",
+  "description": "长久浸浴古老月之力而演化出独特生态的魔兽。\\n传说在漆黑的灾祸抹去诸多生灵之际，边地的森林寂然无声。彼时，划破死寂的是向月而嗥的凛狼。群狼悲歌般的低吼挟着清冷的月光，在无数个夜里回荡于荒野之上。",
+  "entries": {
+    "26300401": {
+      "id": 26300401,
+      "type": "MONSTER_ORDINARY",
+      "affix": null,
+      "hpDrops": [
+        {
+          "id": 22010026,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010026,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 149.424,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 82.896,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.5,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "26300402": {
+      "id": 26300402,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "6.0 磁力魔兽 debuff强化1",
+          "description": "debuff数值强化",
+          "abilityName": [
+            "MonsterAffix_Magbeast_DebuffEnhance1"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010026,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010026,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 149.424,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 82.896,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.5,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "309601": {
+      "images": [
+        "UI_Tutorial_237"
+      ],
+      "description": "浸浴古老月之力而演化出了种种独特生态的魔兽。蕴光的魔兽们会驱使体内的力量，令敌人受缚「蕴光之茧」…一旦受缚，造成的伤害以及受到治疗的效果都将受到影响。\\n不过<color=#FFE14BFF>通过治疗令生命值达到上限<\/color>即可自「蕴光之茧」中破茧而出，并获得「出缠」效果，能力将在短时间内获得增幅，在此时发起反攻吧…"
+    }
+  }
+}

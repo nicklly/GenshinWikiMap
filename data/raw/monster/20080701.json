@@ -1,0 +1,173 @@
+{
+  "id": 20080701,
+  "name": "金礞·霜夜灵嗣",
+  "type": "元素生命",
+  "icon": "UI_MonsterIcon_Moonbeast_Rock",
+  "route": "Gilded Sunshard: Frostnight Scion",
+  "title": "霜夜灵嗣",
+  "specialName": "金礞",
+  "description": "体态瑰美优雅的元素生命，具备极强的元素亲和力。在漫长的岁月中沐染着高浓度的岩元素，最终演化成了如今的形貌。\\n积聚的岩元素几乎将身躯完全覆盖，坚固的角冠也闪耀着如同金珀般的光芒。\\n在终北遗存的祷歌中，它们是受霜月祝福而诞生的生命，象征着纯然的源质与肇始的辉光。或许正是因为如此，它们才会因无法忍受自身的纯白被染上天光的七色，而开始拒斥一切过于接近它们的生灵吧。",
+  "entries": {
+    "20080701": {
+      "id": 20080701,
+      "type": "MONSTER_ORDINARY",
+      "affix": null,
+      "hpDrops": [
+        {
+          "id": 22010027,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010027,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 138.5568,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.5,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "20080702": {
+      "id": 20080702,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "6.0 元素圣兽 地城词缀",
+          "description": "入战直接切状态",
+          "abilityName": [
+            "MonsterAffix_Moonbeast_DungeonMode"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010027,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010027,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 138.5568,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.5,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "84008072": {
+      "id": 84008072,
+      "type": "MONSTER_ORDINARY",
+      "affix": null,
+      "hpDrops": [
+        {
+          "id": 22010027,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010027,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 138.5568,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.5,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "309201": {
+      "images": [
+        "UI_Tutorial_228"
+      ],
+      "description": "在漫长的岁月中，受到月光浸染而具备极强元素亲和力的元素生命。在战斗中，霜夜灵嗣会转化自身进入「晦隐」状态。此状态下，霜夜灵嗣将变得更为强大，<color=#FFE14BFF>使用与霜夜灵嗣相同的元素攻击或月曜反应造成伤害<\/color>，能令其受光，退出「晦隐」状态。"
+    }
+  }
+}

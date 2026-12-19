@@ -1,0 +1,269 @@
+{
+  "id": 23078101,
+  "name": "愚人众特辖队·掷弹兵",
+  "type": "愚人众",
+  "icon": "UI_MonsterIcon_NodKrai_Oprichnik_Male",
+  "route": "Oprichniki Bombardier",
+  "title": "特辖队",
+  "specialName": "掷弹兵",
+  "description": "隶属于愚人众特辖队的士兵，装备了特殊悬浮背包与爆弹，负责执行突破任务。\\n作为具有强大突破能力的兵种，掷弹兵常被前线指挥官派往最凶险的战场，因此成为立功升迁最快的兵种之一。据说，在特辖队内，出身掷弹兵的士官比例远高于其他兵种。",
+  "entries": {
+    "23078101": {
+      "id": 23078101,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 25.12,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004144,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112125": {
+          "name": "磨损的执凭",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112125",
+          "count": "1.26"
+        },
+        "112126": {
+          "name": "精致的执凭",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112126",
+          "count": "0.336"
+        },
+        "112127": {
+          "name": "霜镌的执凭",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112127",
+          "count": "0.084"
+        }
+      }
+    },
+    "23078102": {
+      "id": 23078102,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 25.12,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004144,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112125": {
+          "name": "磨损的执凭",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112125",
+          "count": "1.26"
+        },
+        "112126": {
+          "name": "精致的执凭",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112126",
+          "count": "0.336"
+        },
+        "112127": {
+          "name": "霜镌的执凭",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112127",
+          "count": "0.084"
+        }
+      }
+    },
+    "23078103": {
+      "id": 23078103,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 25.12,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004163,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23078104": {
+      "id": 23078104,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "愚人众特辖队-无磁",
+          "description": "愚人众特辖队-无磁",
+          "abilityName": [
+            "Monster_Oprichnik_NoKuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-远程",
+          "description": "铁皮集群-远程",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Range"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": null,
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 13.584,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 25.12,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          50004163,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": -0.2
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": null
+}

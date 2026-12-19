@@ -1,0 +1,376 @@
+{
+  "id": 23085101,
+  "name": "巡陆艇·尖端全能攻坚型",
+  "type": "愚人众",
+  "icon": "UI_MonsterIcon_Fatuimecha_CoreC_MoveD_AttackA_AttackC_AttackB_Electric",
+  "route": "Cutting Edge All-Purpose Storm Landcruiser",
+  "title": "巡陆艇",
+  "specialName": "尖端全能攻坚型",
+  "description": "均衡了尖端技术、生产成本与出动率，为战斗序列赋予强大穿透力的精锐巡陆艇，是阵线上的重要支点。\\n全能攻坚型的武装综合了多管自动机铳与近战旋刃，使得该型巡陆艇能够从容应对所有交战距离上的敌军，双臂的重型榴铳则能破坏掩体，使得防守方失去工事的掩护。根据愚人众与皇家军事学院共同编写的作战条令，当尖端全能攻坚型巡陆艇进入发起进攻时，周围的所有单位都应与其配合，在敌军的防线上迅速打开缺口，以便进行后续的纵深进攻，彻底瓦解敌军的防线…",
+  "entries": {
+    "23085101": {
+      "id": 23085101,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-磁动力",
+          "description": "铁皮机器-磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Kuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-N-红",
+          "description": "铁皮机器-N-红",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_North"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克2",
+          "description": "铁皮集群-坦克2",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank2"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010010,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 95.088,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112122": {
+          "name": "毁损机轴",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112122",
+          "count": "1.68"
+        },
+        "112123": {
+          "name": "加固机轴",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112123",
+          "count": "0.448"
+        },
+        "112124": {
+          "name": "精制机轴",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112124",
+          "count": "0.112"
+        }
+      }
+    },
+    "23085102": {
+      "id": 23085102,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-磁动力",
+          "description": "铁皮机器-磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Kuuvahki"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-S-蓝",
+          "description": "铁皮机器-S-蓝",
+          "abilityName": [
+            "Monster_Fatuimecha_KuuvahkiType_South"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克2",
+          "description": "铁皮集群-坦克2",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank2"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010010,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 95.088,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": {
+        "202": {
+          "name": "摩拉",
+          "rank": 3,
+          "icon": "UI_ItemIcon_202"
+        },
+        "112122": {
+          "name": "毁损机轴",
+          "rank": 1,
+          "icon": "UI_ItemIcon_112122",
+          "count": "1.68"
+        },
+        "112123": {
+          "name": "加固机轴",
+          "rank": 2,
+          "icon": "UI_ItemIcon_112123",
+          "count": "0.448"
+        },
+        "112124": {
+          "name": "精制机轴",
+          "rank": 3,
+          "icon": "UI_ItemIcon_112124",
+          "count": "0.112"
+        }
+      }
+    },
+    "23085103": {
+      "id": 23085103,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克2",
+          "description": "铁皮集群-坦克2",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank2"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010010,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 95.088,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    },
+    "23085104": {
+      "id": 23085104,
+      "type": "MONSTER_ORDINARY",
+      "affix": [
+        {
+          "name": "铁皮机器-非磁动力",
+          "description": "铁皮机器-非磁动力",
+          "abilityName": [
+            "Monster_Fatuimecha_EnergyType_Steam"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮机器-磁单极",
+          "description": "铁皮机器-磁单极",
+          "abilityName": [
+            "Monster_Fatuimecha_Kuuvahki_SingleMagnet"
+          ],
+          "isCommon": null
+        },
+        {
+          "name": "铁皮集群-坦克2",
+          "description": "铁皮集群-坦克2",
+          "abilityName": [
+            "Monster_Fatuimecha_SquadAI_Tank2"
+          ],
+          "isCommon": null
+        }
+      ],
+      "hpDrops": [
+        {
+          "id": 22010010,
+          "hpPercent": 66
+        },
+        {
+          "id": 22010010,
+          "hpPercent": 33
+        }
+      ],
+      "prop": [
+        {
+          "propType": "FIGHT_PROP_BASE_HP",
+          "initValue": 95.088,
+          "type": "GROW_CURVE_HP_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_ATTACK",
+          "initValue": 75.36,
+          "type": "GROW_CURVE_ATTACK_2"
+        },
+        {
+          "propType": "FIGHT_PROP_BASE_DEFENSE",
+          "initValue": 500,
+          "type": "GROW_CURVE_DEFENSE"
+        }
+      ],
+      "resistance": {
+        "critical": [
+          0,
+          0
+        ],
+        "fireSubHurt": 0.1,
+        "grassSubHurt": 0.1,
+        "waterSubHurt": 0.1,
+        "elecSubHurt": 0.1,
+        "windSubHurt": 0.1,
+        "iceSubHurt": 0.1,
+        "rockSubHurt": 0.1,
+        "physicalSubHurt": 0.1
+      },
+      "fundamentalForce": null,
+      "reward": null
+    }
+  },
+  "tips": {
+    "309501": {
+      "images": [
+        "UI_Tutorial_234"
+      ],
+      "description": "巡弋于陆地的武装舰艇，具备强大的武装，经过改造后，能够借由月矩力施展特殊的功能。在它们运用月矩力时，利用<color=#FFE14BFF>感电或月感电元素反应，攻击到一定次数<\/color>，即可令其停止。\\n不过既然它用的是月矩力…说不定此时利用月矩力的性质，也能在进攻中取得奇效。"
+    }
+  }
+}

@@ -26,3 +26,4 @@ CHARACTER_MAP_RESULT = RESULTS / 'character_map'
 CHARACTER_MAP_RESULT_RAW = RESULTS / 'raw' / 'character_map'
 
 MONSTER_MAP_RESULT = RESULTS / 'monster_map'
+MATERIAL_MAP_RESULT = RESULTS / 'material_map'

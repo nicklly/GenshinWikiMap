@@ -244,6 +244,69 @@
     "icon": "UI_MonsterIcon_Raijin",
     "route": "Thunder Manifestation"
   },
+  "20080101": {
+    "id": 20080101,
+    "name": "辉电·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Electric",
+    "route": "Gleaming Charge: Frostnight Scion"
+  },
+  "20080201": {
+    "id": 20080201,
+    "name": "蔓结·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Grass",
+    "route": "Tangled Vines: Frostnight Scion"
+  },
+  "20080301": {
+    "id": 20080301,
+    "name": "灼烜·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Fire",
+    "route": "Blazing Brilliance: Frostnight Scion"
+  },
+  "20080401": {
+    "id": 20080401,
+    "name": "凌晶·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Ice",
+    "route": "Icy Crystal: Frostnight Scion"
+  },
+  "20080501": {
+    "id": 20080501,
+    "name": "涌流·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Water",
+    "route": "Surging Currents: Frostnight Scion"
+  },
+  "20080601": {
+    "id": 20080601,
+    "name": "驰岚·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Wind",
+    "route": "Veiled Cloudchaser: Frostnight Scion"
+  },
+  "20080701": {
+    "id": 20080701,
+    "name": "金礞·霜夜灵嗣",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Moonbeast_Rock",
+    "route": "Gilded Sunshard: Frostnight Scion"
+  },
+  "20081001": {
+    "id": 20081001,
+    "name": "霜夜巡天灵主",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_HerraFrost",
+    "route": "Frostnight Herra"
+  },
+  "20090101": {
+    "id": 20090101,
+    "name": "冰结镜映体",
+    "type": "ELEMENTAL",
+    "icon": "UI_MonsterIcon_Crystalian_01",
+    "route": "Icebound Reflection"
+  },
   "21010101": {
     "id": 21010101,
     "name": "丘丘人",
@@ -629,6 +692,34 @@
     "icon": "UI_MonsterIcon_TheAbyss_Rhizome",
     "route": "Tenebrous Mimiflora"
   },
+  "22130001": {
+    "id": 22130001,
+    "name": "荒野幽徒",
+    "type": "ABYSS",
+    "icon": "UI_MonsterIcon_WildHunt",
+    "route": "Wilderness Exile"
+  },
+  "22131001": {
+    "id": 22131001,
+    "name": "荒野狂狩士",
+    "type": "ABYSS",
+    "icon": "UI_MonsterIcon_WildHunt_Elite",
+    "route": "Wilderness Hunter"
+  },
+  "22140101": {
+    "id": 22140101,
+    "name": "深黯钓客",
+    "type": "ABYSS",
+    "icon": "UI_MonsterIcon_Lloigor_Sub",
+    "route": "Fisher of Hidden Depths"
+  },
+  "22150101": {
+    "id": 22150101,
+    "name": "深黯魇语之主",
+    "type": "ABYSS",
+    "icon": "UI_MonsterIcon_Lloigor_Primo",
+    "route": "Lord of the Hidden Depths: Whisperer of Nightmares"
+  },
   "23010101": {
     "id": 23010101,
     "name": "愚人众先遣队·冰铳重卫士",
@@ -712,6 +803,132 @@
     "type": "FATUI",
     "icon": "UI_MonsterIcon_Fatuus_Escadron_Wind",
     "route": "Wind Operative"
+  },
+  "23070101": {
+    "id": 23070101,
+    "name": "愚人众特辖队·线列军",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_NodKrai_Oprichnik_Male",
+    "route": "Oprichniki Line Trooper"
+  },
+  "23072101": {
+    "id": 23072101,
+    "name": "愚人众特辖队·支援兵",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_NodKrai_Oprichnik_MuscleMan",
+    "route": "Oprichniki Support Trooper"
+  },
+  "23073101": {
+    "id": 23073101,
+    "name": "愚人众特辖队·榴铳手",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_NodKrai_Oprichnik_Female",
+    "route": "Oprichniki Grenadier"
+  },
+  "23074101": {
+    "id": 23074101,
+    "name": "愚人众特辖队·先锋士",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_NodKrai_Oprichnik_Male",
+    "route": "Oprichniki Vanguard"
+  },
+  "23076101": {
+    "id": 23076101,
+    "name": "愚人众特辖队·疗愈师",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_NodKrai_Oprichnik_Male",
+    "route": "Oprichniki Medic"
+  },
+  "23078101": {
+    "id": 23078101,
+    "name": "愚人众特辖队·掷弹兵",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_NodKrai_Oprichnik_Male",
+    "route": "Oprichniki Bombardier"
+  },
+  "23079101": {
+    "id": 23079101,
+    "name": "愚人众特辖队·火刃突击队",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Oprichnik_Male_Strong_LanceArquebus",
+    "route": "Oprichniki Fireblade Shock Trooper"
+  },
+  "23079201": {
+    "id": 23079201,
+    "name": "愚人众特辖队·冰雹重炮手",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Oprichnik_Male_Fat_CannonShield",
+    "route": "Oprichniki Hailstorm Cannoneer"
+  },
+  "23079301": {
+    "id": 23079301,
+    "name": "愚人众特辖队·雷霰近卫军",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Oprichnik_Female_Slim_MachineGun",
+    "route": "Oprichniki Thunderblitz Gvardiya"
+  },
+  "23080101": {
+    "id": 23080101,
+    "name": "巡陆艇·近战攻坚型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreA_MoveB_AttackA_Fire",
+    "route": "Close Combat Storm Landcruiser"
+  },
+  "23080201": {
+    "id": 23080201,
+    "name": "巡陆艇·近战斥候型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreA_MoveA_AttackC_Water",
+    "route": "Close Combat Scout Landcruiser"
+  },
+  "23080301": {
+    "id": 23080301,
+    "name": "巡陆艇·强侦攻坚型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreB_MoveB_AttackB_Grass",
+    "route": "Force Recon Storm Landcruiser"
+  },
+  "23080401": {
+    "id": 23080401,
+    "name": "巡陆艇·强侦斥候型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreB_MoveA_AttackB_Ice",
+    "route": "Force Recon Scout Landcruiser"
+  },
+  "23080501": {
+    "id": 23080501,
+    "name": "巡陆艇·强侦地效型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreB_MoveE_AttackB_Wind",
+    "route": "Force Recon Ground Effect Landcruiser"
+  },
+  "23085101": {
+    "id": 23085101,
+    "name": "巡陆艇·尖端全能攻坚型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreC_MoveD_AttackA_AttackC_AttackB_Electric",
+    "route": "Cutting Edge All-Purpose Storm Landcruiser"
+  },
+  "23085201": {
+    "id": 23085201,
+    "name": "巡陆艇·尖端全能斥候型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreC_MoveC_AttackD_AttackC_AttackB_Water",
+    "route": "Cutting Edge All-Purpose Scout Landcruiser"
+  },
+  "23085301": {
+    "id": 23085301,
+    "name": "巡陆艇·尖端火力地效型",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_CoreC_MoveF_AttackB_Fire",
+    "route": "Cutting Edge Fire Support Ground Effect Landcruiser"
+  },
+  "23090101": {
+    "id": 23090101,
+    "name": "超重型陆巡舰·机动战垒",
+    "type": "FATUI",
+    "icon": "UI_MonsterIcon_Fatuimecha_AMP",
+    "route": "Super-Heavy Landrover: Mechanized Fortress"
   },
   "24010101": {
     "id": 24010101,
@@ -944,6 +1161,34 @@
     "icon": "UI_MonsterIcon_DragonCollar",
     "route": "Secret Source Automaton: Overseer Device"
   },
+  "24090601": {
+    "id": 24090601,
+    "name": "先驱秘源统辖阵列",
+    "type": "AUTOMATRON",
+    "icon": "UI_MonsterIcon_Monitor_01",
+    "route": "Precursor's Secret Source Matrix of Overseer Network"
+  },
+  "24100101": {
+    "id": 24100101,
+    "name": "重拳出击鸭",
+    "type": "AUTOMATRON",
+    "icon": "UI_MonsterIcon_Gastrobot_01",
+    "route": "Knuckle Duckle"
+  },
+  "24110101": {
+    "id": 24110101,
+    "name": "辖域守护者",
+    "type": "AUTOMATRON",
+    "icon": "UI_MonsterIcon_Watcher_Normal_01",
+    "route": "Domain Keeper"
+  },
+  "24111101": {
+    "id": 24111101,
+    "name": "守望者·堕天",
+    "type": "AUTOMATRON",
+    "icon": "UI_MonsterIcon_Watcher_Primo_01",
+    "route": "Watcher: Fallen Vigil"
+  },
   "25010201": {
     "id": 25010201,
     "name": "盗宝团·斥候",
@@ -1062,6 +1307,132 @@
     "type": "HUMAN",
     "icon": "UI_MonsterIcon_Samurai_Kairagi_02",
     "route": "Kairagi: Fiery Might"
+  },
+  "25130101": {
+    "id": 25130101,
+    "name": "持戟羽骑士",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Human_Girl_Vila_Glaive",
+    "route": "Winged Halberd-Knight"
+  },
+  "25130201": {
+    "id": 25130201,
+    "name": "舞空羽骑士",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Human_Girl_Vila_Blade",
+    "route": "Winged Soarer Knight"
+  },
+  "25131001": {
+    "id": 25131001,
+    "name": "兽怪投掷者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Vukodlak_Strong_NoWeapon",
+    "route": "Volkodlak Lobber"
+  },
+  "25131201": {
+    "id": 25131201,
+    "name": "兽怪敲打者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Vukodlak_Strong_Sword",
+    "route": "Volkodlak Basher"
+  },
+  "25131401": {
+    "id": 25131401,
+    "name": "兽怪捷掠者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Vukodlak_Thin_Sword",
+    "route": "Volkodlak Raider"
+  },
+  "25131601": {
+    "id": 25131601,
+    "name": "兽怪瞄击者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Vukodlak_Thin_Pistol",
+    "route": "Volkodlak Sharpshooter"
+  },
+  "25132601": {
+    "id": 25132601,
+    "name": "狮獒护卫",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Volkodlak_Sheepdog",
+    "route": "Leomastiff Guard"
+  },
+  "25132701": {
+    "id": 25132701,
+    "name": "长耳强袭者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Volkodlak_Arctichare",
+    "route": "Long-Eared Striker"
+  },
+  "25132801": {
+    "id": 25132801,
+    "name": "渠道联络人",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Volkodlak_Beaver",
+    "route": "Channel Contact"
+  },
+  "25133601": {
+    "id": 25133601,
+    "name": "牙兽狂徒",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Volkodlak_Mammoth",
+    "route": "Fanged Zealot"
+  },
+  "25133701": {
+    "id": 25133701,
+    "name": "嗥狼追猎者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Volkodlak_Greyhound",
+    "route": "Voywolf Hunter"
+  },
+  "25134601": {
+    "id": 25134601,
+    "name": "浪涛锚定者",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Volkodlak_Whale",
+    "route": "Wavebinder"
+  },
+  "25135001": {
+    "id": 25135001,
+    "name": "凝冰秘法师",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Human_Female_Staff_Snegurochka",
+    "route": "Glaciomancer"
+  },
+  "25135101": {
+    "id": 25135101,
+    "name": "凝冰戍卫",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Snegurochka_Male",
+    "route": "Glacial Warden"
+  },
+  "25135202": {
+    "id": 25135202,
+    "name": "游雪的护刃",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Snegurochka_Contessa_02",
+    "route": "Guardian Blade of Drifting Snow"
+  },
+  "25137001": {
+    "id": 25137001,
+    "name": "苍遒的木灵长",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Leshy_Mature_01",
+    "route": "Rugged Elder Leshy"
+  },
+  "25138001": {
+    "id": 25138001,
+    "name": "幼嫩的分节树",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Leshy_Normal_01",
+    "route": "Juvenile Tree Segment"
+  },
+  "25140101": {
+    "id": 25140101,
+    "name": "不灭衍生造物",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Zharptitsa_02",
+    "route": "Immortal Construct"
   },
   "25210101": {
     "id": 25210101,
@@ -1945,6 +2316,104 @@
     "icon": "UI_MonsterIcon_VolcanoWeasel",
     "route": "Furnace Shell Mountain Weasel"
   },
+  "26300101": {
+    "id": 26300101,
+    "name": "蕴光奇羊",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Magbeast_Argali",
+    "route": "Radiant Antelope"
+  },
+  "26300201": {
+    "id": 26300201,
+    "name": "蕴光刃犀",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Magbeast_Rhino",
+    "route": "Radiant Bladehorn"
+  },
+  "26300301": {
+    "id": 26300301,
+    "name": "蕴光璇蛸",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Magbeast_Squid",
+    "route": "Radiant Lunapod"
+  },
+  "26300401": {
+    "id": 26300401,
+    "name": "蕴光凛狼",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Magbeast_Steppenwolf",
+    "route": "Radiant Glacial Wolf"
+  },
+  "26301101": {
+    "id": 26301101,
+    "name": "蕴光月幻蝶",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Magbeast_Pergesa",
+    "route": "Radiant Moonfly"
+  },
+  "26302101": {
+    "id": 26302101,
+    "name": "蕴光月守宫",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Magbeast_Gecko",
+    "route": "Radiant Moongecko"
+  },
+  "26310101": {
+    "id": 26310101,
+    "name": "嵌合鍪甲兽",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_BeetleLion",
+    "route": "Chimeric Armored Beast"
+  },
+  "26310201": {
+    "id": 26310201,
+    "name": "嵌合梭地兽",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_OwlPangolin",
+    "route": "Chimeric Burrowbeast"
+  },
+  "26310301": {
+    "id": 26310301,
+    "name": "嵌合翼象兽",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_ElephantBird",
+    "route": "Chimeric Winged Elephant"
+  },
+  "26310401": {
+    "id": 26310401,
+    "name": "嵌合角熊",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_BearDeer",
+    "route": "Chimeric Horned Bear"
+  },
+  "26310501": {
+    "id": 26310501,
+    "name": "嵌合翼骏狮",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_Manticore",
+    "route": "Chimeric Winged Lion"
+  },
+  "26310701": {
+    "id": 26310701,
+    "name": "嵌合鳄蹄兽",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_CrocodileBoar",
+    "route": "Chimeric Crocohoof"
+  },
+  "26310801": {
+    "id": 26310801,
+    "name": "嵌合蝎尾怪",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_ScorpionChicken",
+    "route": "Chimeric Skorp"
+  },
+  "26311001": {
+    "id": 26311001,
+    "name": "嵌合海盘兽",
+    "type": "BEAST",
+    "icon": "UI_MonsterIcon_Chimera_Starlutra",
+    "route": "Chimeric Shellspinner"
+  },
   "28010101": {
     "id": 28010101,
     "name": "黄金蟹",
@@ -2036,6 +2505,13 @@
     "icon": "UI_AnimalIcon_Lizard_05",
     "route": "Red Tailed Lizard"
   },
+  "28010209": {
+    "id": 28010209,
+    "name": "芒脊守宫",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_Lizard_Laurus_01",
+    "route": "Thornback Gecko"
+  },
   "28010301": {
     "id": 28010301,
     "name": "青蛙",
@@ -2091,6 +2567,20 @@
     "type": "CRITTER",
     "icon": "UI_AnimalIcon_Eel_04",
     "route": "Quicksand Eel"
+  },
+  "28010502": {
+    "id": 28010502,
+    "name": "古石螺",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_NodSquid_02",
+    "route": "Atapetra Conch"
+  },
+  "28010602": {
+    "id": 28010602,
+    "name": "岩居蟹",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_FauneAbyssale_HermitCrab_Larva_Magnet_S",
+    "route": "Rock Crab"
   },
   "28020101": {
     "id": 28020101,
@@ -2203,6 +2693,13 @@
     "type": "ANIMAL",
     "icon": "UI_AnimalIcon_Dog_DropEar_03",
     "route": "Amber Hunting Hound"
+  },
+  "28020414": {
+    "id": 28020414,
+    "name": "雪地犬",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_SledDog_01",
+    "route": "Morozhound"
   },
   "28020501": {
     "id": 28020501,
@@ -2323,6 +2820,13 @@
     "icon": "UI_AnimalIcon_Tortoise_03",
     "route": "Ancient Glazeback Turtle"
   },
+  "28021004": {
+    "id": 28021004,
+    "name": "页岩龟",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Tortoise_04",
+    "route": "Shaleshell"
+  },
   "28021101": {
     "id": 28021101,
     "name": "淑女犬",
@@ -2351,6 +2855,62 @@
     "icon": "UI_AnimalIcon_Beaver_01",
     "route": "Leisurely Otter"
   },
+  "28021401": {
+    "id": 28021401,
+    "name": "帔髦獾",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Wolverine_01_N",
+    "route": "Chic Badger"
+  },
+  "28021404": {
+    "id": 28021404,
+    "name": "茸茸獾",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Wolverine_04",
+    "route": "Fuzzbadger"
+  },
+  "28021501": {
+    "id": 28021501,
+    "name": "凛角鹿",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Reindeer_01",
+    "route": "Rimehorn Deer"
+  },
+  "28021502": {
+    "id": 28021502,
+    "name": "驼角鹿",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Reindeer_02",
+    "route": "Camelhorn Deer"
+  },
+  "28021503": {
+    "id": 28021503,
+    "name": "雪驼鹿",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Reindeer_03",
+    "route": "Severelk"
+  },
+  "28021601": {
+    "id": 28021601,
+    "name": "软猬兽",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Hedgehog_01",
+    "route": "Fluffahog"
+  },
+  "28021603": {
+    "id": 28021603,
+    "name": "小小硬猬兽",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Hedgehog_02",
+    "route": "Tiny Ironquill"
+  },
+  "28021701": {
+    "id": 28021701,
+    "name": "极地熊",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Bear_01",
+    "route": "Polyarbear"
+  },
   "28022001": {
     "id": 28022001,
     "name": "长颈角犀",
@@ -2364,6 +2924,20 @@
     "type": "ANIMAL",
     "icon": "UI_AnimalIcon_Goat_01",
     "route": "Fluff-Fleece Goat"
+  },
+  "28022102": {
+    "id": 28022102,
+    "name": "暮暮羊",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Goat_02",
+    "route": "Dusky Goat"
+  },
+  "28022105": {
+    "id": 28022105,
+    "name": "栗栗羊",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Goat_02_04",
+    "route": "Chestnut Goat"
   },
   "28022201": {
     "id": 28022201,
@@ -2400,6 +2974,20 @@
     "icon": "UI_AnimalIcon_Capra_01",
     "route": "Cacaua Goat"
   },
+  "28022901": {
+    "id": 28022901,
+    "name": "钝角犀",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_NodRhino_01",
+    "route": "Blunthorn Rhino"
+  },
+  "28023001": {
+    "id": 28023001,
+    "name": "苍绒狼",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Wolf_01",
+    "route": "Pale-Furred Wolf"
+  },
   "28030101": {
     "id": 28030101,
     "name": "蓝翎鹭",
@@ -2427,6 +3015,13 @@
     "type": "AVIARY",
     "icon": "UI_AnimalIcon_Crane_Flamingo_01",
     "route": "Red Flamingo"
+  },
+  "28030108": {
+    "id": 28030108,
+    "name": "灰颈鹳",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Crane_Laurus_01",
+    "route": "Cinderneck Stork"
   },
   "28030201": {
     "id": 28030201,
@@ -2659,6 +3254,34 @@
     "icon": "UI_AnimalIcon_Cacatuidae_01",
     "route": "Halberd-Crest Bird"
   },
+  "28030710": {
+    "id": 28030710,
+    "name": "冠饰鹰",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Falcon_Laurus_01",
+    "route": "Crowned Eagle"
+  },
+  "28030711": {
+    "id": 28030711,
+    "name": "赤腹兰鸻",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Bird_Small_Snezhnaya_01",
+    "route": "Red-Bellied Plover"
+  },
+  "28030712": {
+    "id": 28030712,
+    "name": "夜角鸮",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Owl_01",
+    "route": "Nochhornowl"
+  },
+  "28030723": {
+    "id": 28030723,
+    "name": "巡风渔鸥",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Seagull_02",
+    "route": "Windvigil Angler Gull"
+  },
   "28030801": {
     "id": 28030801,
     "name": "厚羽围脖雉",
@@ -2679,6 +3302,20 @@
     "type": "AVIARY",
     "icon": "UI_AnimalIcon_Penguin_01",
     "route": "Flowfire Bird"
+  },
+  "28031101": {
+    "id": 28031101,
+    "name": "双辉长翎鹮",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Frigatebird_01_N",
+    "route": "Dualblaze Longplume Ibis"
+  },
+  "28031201": {
+    "id": 28031201,
+    "name": "海崖鹦",
+    "type": "AVIARY",
+    "icon": "UI_AnimalIcon_Puffin_01",
+    "route": "Puffin"
   },
   "28040101": {
     "id": 28040101,
@@ -2791,6 +3428,13 @@
     "type": "FISH",
     "icon": "UI_ItemIcon_131012",
     "route": "Rusty Koi"
+  },
+  "28040403": {
+    "id": 28040403,
+    "name": "綦假龙",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131053",
+    "route": "Cerulean Doppeldrake"
   },
   "28040501": {
     "id": 28040501,
@@ -3030,6 +3674,104 @@
     "icon": "UI_ItemIcon_131045",
     "route": "Secret Source Scout Sweeper"
   },
+  "28041601": {
+    "id": 28041601,
+    "name": "无奇巨斧鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131046",
+    "route": "Common Axehead Fish"
+  },
+  "28041602": {
+    "id": 28041602,
+    "name": "冷冽巨斧鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131047",
+    "route": "Frosted Axehead Fish"
+  },
+  "28041603": {
+    "id": 28041603,
+    "name": "炽铁巨斧鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131048",
+    "route": "Blazing Axehead Fish"
+  },
+  "28041701": {
+    "id": 28041701,
+    "name": "素素凶凶鲨",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131049",
+    "route": "Veggie Mauler Shark"
+  },
+  "28041702": {
+    "id": 28041702,
+    "name": "虹光凶凶鲨",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131050",
+    "route": "Neon Mauler Shark"
+  },
+  "28041801": {
+    "id": 28041801,
+    "name": "蓝昼明眼鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131051",
+    "route": "Azuregaze Crystal-Eye"
+  },
+  "28041802": {
+    "id": 28041802,
+    "name": "夜色明眼鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131052",
+    "route": "Nightgaze Crystal-Eye"
+  },
+  "28041901": {
+    "id": 28041901,
+    "name": "月芒水母",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_JellyFish_02",
+    "route": "Moonglow Jellyfish"
+  },
+  "28042001": {
+    "id": 28042001,
+    "name": "炭灰雪圆鳍",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131054",
+    "route": "Charcoal Snowfin"
+  },
+  "28042002": {
+    "id": 28042002,
+    "name": "奶油雪圆鳍",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131055",
+    "route": "Cream Snowfin"
+  },
+  "28042003": {
+    "id": 28042003,
+    "name": "月光雪圆鳍",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131056",
+    "route": "Moonlight Snowfin"
+  },
+  "28042101": {
+    "id": 28042101,
+    "name": "赤甜星花鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131057",
+    "route": "Ruby Starbloom Fish"
+  },
+  "28042102": {
+    "id": 28042102,
+    "name": "青仙星花鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131058",
+    "route": "Frostpetal Starbloom Fish"
+  },
+  "28042103": {
+    "id": 28042103,
+    "name": "虹晶星花鱼",
+    "type": "FISH",
+    "icon": "UI_ItemIcon_131059",
+    "route": "Iridescent Starbloom Fish"
+  },
   "28050101": {
     "id": 28050101,
     "name": "风晶蝶",
@@ -3149,6 +3891,34 @@
     "icon": "UI_AnimalIcon_Boltbug_Firebug_01",
     "route": "Crystal Beetle"
   },
+  "28051001": {
+    "id": 28051001,
+    "name": "月萤虫",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_Boltbug_CrystalCore_01",
+    "route": "Moonglow Firefly"
+  },
+  "28051101": {
+    "id": 28051101,
+    "name": "空羽蛾",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_Wisp_PlumeMoth_01",
+    "route": "Etherwing Moth"
+  },
+  "28051201": {
+    "id": 28051201,
+    "name": "冰魄虫",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_Boltbug_KrsnikFly_01",
+    "route": "Ledobug"
+  },
+  "28051301": {
+    "id": 28051301,
+    "name": "晶矿虫",
+    "type": "CRITTER",
+    "icon": "UI_AnimalIcon_Boltbug_KrsnikGround_01",
+    "route": "Kristall Bug"
+  },
   "28060101": {
     "id": 28060101,
     "name": "棘冠鳄",
@@ -3197,6 +3967,27 @@
     "type": "ANIMAL",
     "icon": "UI_AnimalIcon_Chrysopelea",
     "route": "Flying Serpent"
+  },
+  "28061601": {
+    "id": 28061601,
+    "name": "白驮兽",
+    "type": "ANIMAL",
+    "icon": "UI_AnimalIcon_Megamoth_Snezhnaya",
+    "route": "White Sumpter Beast"
+  },
+  "28070701": {
+    "id": 28070701,
+    "name": "霜鳍鲸",
+    "type": "FISH",
+    "icon": "UI_AnimalIcon_Orca_01",
+    "route": "Frostfin Whale"
+  },
+  "28070801": {
+    "id": 28070801,
+    "name": "月芒霜鳍鲸",
+    "type": "FISH",
+    "icon": "UI_AnimalIcon_Orca_01_Alter",
+    "route": "Moonglow Frostfin Whale"
   },
   "29010101": {
     "id": 29010101,
@@ -3281,5 +4072,26 @@
     "type": "BOSS",
     "icon": "UI_MonsterIcon_GiantChess",
     "route": "The Game Before the Gate"
+  },
+  "29130201": {
+    "id": 29130201,
+    "name": "「博士」",
+    "type": "BOSS",
+    "icon": "UI_MonsterIcon_Dotorre_Moon",
+    "route": "The Doctor"
+  },
+  "29150101": {
+    "id": 29150101,
+    "name": "多托雷",
+    "type": "BOSS",
+    "icon": "UI_MonsterIcon_DrData",
+    "route": "Il Dottore"
+  },
+  "29170101": {
+    "id": 29170101,
+    "name": "永恒超验统辖矩阵",
+    "type": "BOSS",
+    "icon": "UI_MonsterIcon_Metatron",
+    "route": "Matrix of Eternally Transcendent Algorithms"
   }
 }
